@@ -1,0 +1,43 @@
+text_original,text_cleaned,actual_emotion,predicted_original,predicted_cleaned,original_correct,cleaned_correct,category
+কিয়নো তেওঁ নগৰৰ চাৰিওফালে বাঁধি আগৰে পৰা security ব্যৱস্থা কৰি ৰাখিছিল,কিয়নো তেওঁ নগৰৰ চাৰিওফালে বাঁধি আগৰে পৰা security ব্যৱস্থা কৰি ৰাখিছিল,anger,anger,joy,True,False,Cleaning Hurt
+উৎস Facebook,উৎস Facebook,disgust,disgust,neutral,True,False,Cleaning Hurt
+মই এই ideas আগবঢ়াইছিলো,মই এই ideas আগবঢ়াইছিলো,anticipation,anticipation,trust,True,False,Cleaning Hurt
+তেওঁ কয় যে চৰকাৰে ৬ মাহৰ maternity leave আৰম্ভ কৰিছে,তেওঁ কয় যে চৰকাৰে ৬ মাহৰ maternity leave আৰম্ভ কৰিছে,trust,trust,joy,True,False,Cleaning Hurt
+ততাতৈয়াকৈ আমি এটা team প্ৰেৰণ কৰো,ততাতৈয়াকৈ আমি এটা team প্ৰেৰণ কৰো,anger,anger,joy,True,False,Cleaning Hurt
+প্ৰণালী monitoring ব্যৱস্থা,প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,sadness,True,False,Cleaning Hurt
+অৱশেষত দৰং police,অৱশেষত দৰং police,anticipation,anticipation,trust,True,False,Cleaning Hurt
+কেনীয়ে promised দিছে যে এইখন হৈছে সম্পূৰ্ণৰূপে কমেডী চিনেমা যিখন বন্ধু আৰু পৰিয়ালৰ সৈতে কেইবাবাৰো উপভোগ কৰিব পাৰিব,কেনীয়ে promised দিছে যে এইখন হৈছে সম্পূৰ্ণৰূপে কমেডী চিনেমা যিখন বন্ধু আৰু পৰিয়ালৰ সৈতে কেইবাবাৰো উপভোগ কৰিব পাৰিব,sadness,sadness,joy,True,False,Cleaning Hurt
+সেয়েহে ইয়াক shutdown কৰিব লাগে,সেয়েহে ইয়াক shutdown কৰিব লাগে,anger,anger,joy,True,False,Cleaning Hurt
+আপোনাৰ next project কি হব,আপোনাৰ next project কি হব,trust,trust,joy,True,False,Cleaning Hurt
+পূৰ্বৰ Congressৰ,পূৰ্বৰ Congressৰ,surprise,surprise,neutral,True,False,Cleaning Hurt
+মই ভাবোঁ এই কথাবোৰে আচলতে a sense of purpose নতুবা a sense of belonging অনুভৱ কৰিবলৈ বাধ্য কৰায়,মই ভাবোঁ এই কথাবোৰে আচলতে a sense of purpose নতুবা a sense of belonging অনুভৱ কৰিবলৈ বাধ্য কৰায়,trust,trust,anger,True,False,Cleaning Hurt
+digital classrooms ছাত্ৰ ছাত্ৰীৰ সকলোক engagement increase কৰিবলৈ gamification strategies ব্যৱহাৰ কৰা হৈছে,digital classrooms ছাত্ৰ ছাত্ৰীৰ সকলোক engagement increase কৰিবলৈ gamification strategies ব্যৱহাৰ কৰা হৈছে,trust,trust,joy,True,False,Cleaning Hurt
+দুৰ্ঘটনাৰ পিছতে ৰাজপথত তীব্ৰ যান jamৰ সৃষ্টি হয়,দুৰ্ঘটনাৰ পিছতে ৰাজপথত তীব্ৰ যান jamৰ সৃষ্টি হয়,anger,anger,joy,True,False,Cleaning Hurt
+Payment deadline টো মনত ৰাখিব,Payment deadline টো মনত ৰাখিব,anger,anger,joy,True,False,Cleaning Hurt
+মথি ৪ ⁠ ৮ ১০ ২২ ⁠ ১৭ ২১ যোহন ৬ ⁠ ১৫ যীচুৱে বজাই ৰাখা ity আনৰ লাভৰ হকে কাৰ্য্য কৰিবলৈ বাধা নিদিলে,মথি ৪ ⁠ ৮ ১০ ২২ ⁠ ১৭ ২১ যোহন ৬ ⁠ ১৫ যীচুৱে বজাই ৰাখা ity আনৰ লাভৰ হকে কাৰ্য্য কৰিবলৈ বাধা নিদিলে,anger,anger,sadness,True,False,Cleaning Hurt
+তাকো talent pool ৰ এক প্ৰয়াস,তাকো talent pool ৰ এক প্ৰয়াস,neutral,neutral,anger,True,False,Cleaning Hurt
+High cholesterol এতিয়া country biggest health issues ভিতৰত এটা,High cholesterol এতিয়া country biggest health issues ভিতৰত এটা,anger,anger,trust,True,False,Cleaning Hurt
+ইয়াত Jesus peace vibes,ইয়াত Jesus peace vibes,trust,trust,fear,True,False,Cleaning Hurt
+আপোনাৰ বিশ্বাসী মানুহ definitely আপোনাৰ আশে পাশে থাকে,আপোনাৰ বিশ্বাসী মানুহ definitely আপোনাৰ আশে পাশে থাকে,trust,trust,joy,True,False,Cleaning Hurt
+Data,Data,anticipation,anticipation,trust,True,False,Cleaning Hurt
+ঘটনাৰ description মতে তি আৰ,ঘটনাৰ description মতে তি আৰ,anger,anger,trust,True,False,Cleaning Hurt
+মগজুৰ ভিতৰত হোৱা mental battleটো অতি কঠিন আছিল,মগজুৰ ভিতৰত হোৱা mental battleটো অতি কঠিন আছিল,anger,anger,joy,True,False,Cleaning Hurt
+বংগৰ তৃণমূল কংগ্ৰেছৰ বিধায়ক সব্যসাচী দত্তৰ যোগদান,বংগৰ তৃণমূল কংগ্ৰেছৰ বিধায়ক সব্যসাচী দত্তৰ যোগদান,trust,trust,anger,True,False,Cleaning Hurt
+যিহোৱাত ভাৰসা ৰাখাটো কোনো সামান্য issue নহয়,যিহোৱাত ভাৰসা ৰাখাটো কোনো সামান্য issue নহয়,sadness,sadness,joy,True,False,Cleaning Hurt
+আনকি ই পাপৰ পৰা repentance পোৱাত এক মুখ্য ভূমিকা আদায় কৰিলে,আনকি ই পাপৰ পৰা repentance পোৱাত এক মুখ্য ভূমিকা আদায় কৰিলে,anger,anger,joy,True,False,Cleaning Hurt
+উইজেট column,উইজেট column,surprise,surprise,neutral,True,False,Cleaning Hurt
+Check layout হিচাপে p,Check layout হিচাপে p,anger,anger,joy,True,False,Cleaning Hurt
+ব্যৱহাৰৰ উদ্দেশ্যে চিহ্নিত database,ব্যৱহাৰৰ উদ্দেশ্যে চিহ্নিত database,trust,trust,joy,True,False,Cleaning Hurt
+প্ৰধানমন্ত্ৰীয়ে লগতে কয় যে ৰিয়েল ইষ্টেট ৰেগুলেটৰী অথৰিটি চমুকৈ RERAই গ্ৰাহক আৰু ৰিয়েল ইষ্টেট ডেভেলপাৰসকলৰ মাজৰ সম্পৰ্ক শক্তিশালী কৰি তুলিছে,প্ৰধানমন্ত্ৰীয়ে লগতে কয় যে ৰিয়েল ইষ্টেট ৰেগুলেটৰী অথৰিটি চমুকৈ RERAই গ্ৰাহক আৰু ৰিয়েল ইষ্টেট ডেভেলপাৰসকলৰ মাজৰ সম্পৰ্ক শক্তিশালী কৰি তুলিছে,anger,anger,joy,True,False,Cleaning Hurt
+শুভ প্ৰাপ্তি,শুভ প্ৰাপ্তি,surprise,surprise,neutral,True,False,Cleaning Hurt
+আপুনি যি choice কৰে সেয়া সত্যতে Jehovahৰ বাবে চিন্তাৰ বিষয়নে,আপুনি যি choice কৰে সেয়া সত্যতে Jehovahৰ বাবে চিন্তাৰ বিষয়নে,anger,anger,joy,True,False,Cleaning Hurt
+Pollution নিয়ন্ত্ৰণ,Pollution নিয়ন্ত্ৰণ,fear,fear,neutral,True,False,Cleaning Hurt
+Film production,Film production,neutral,neutral,trust,True,False,Cleaning Hurt
+স্বচ্ছ শক্তি খণ্ডত gas নিৰ্ভৰ অর্থনীতিৰ ভূমিকাৰ কথা ব্যাখ্যা কৰি প্ৰধানমন্ত্রীয়ে কয় যে স্বচ্ছ শক্তি খণ্ডৰ ক্ষেত্ৰত সামগ্রিক solution দিয়াত চিটী গেছ বিতৰণ ব্যৱস্থাই গুৰুত্বপূর্ণ ভূমিকা পালন কৰিব,স্বচ্ছ শক্তি খণ্ডত gas নিৰ্ভৰ অর্থনীতিৰ ভূমিকাৰ কথা ব্যাখ্যা কৰি প্ৰধানমন্ত্রীয়ে কয় যে স্বচ্ছ শক্তি খণ্ডৰ ক্ষেত্ৰত সামগ্রিক solution দিয়াত চিটী গেছ বিতৰণ ব্যৱস্থাই গুৰুত্বপূর্ণ ভূমিকা পালন কৰিব,anger,anger,joy,True,False,Cleaning Hurt
+digital classrooms ছাত্ৰীৰ সকলোক engagement কৰিবলৈ strategies ব্যৱহাৰ কৰা হৈছে,digital classrooms ছাত্ৰীৰ সকলোক engagement কৰিবলৈ strategies ব্যৱহাৰ কৰা হৈছে,trust,trust,sadness,True,False,Cleaning Hurt
+পৰৱৰ্তী articleত কোৱা হব,পৰৱৰ্তী articleত কোৱা হব,sadness,sadness,trust,True,False,Cleaning Hurt
+received হৈছ,received হৈছ,anticipation,anticipation,trust,True,False,Cleaning Hurt
+বাইবেলৰ ঘটনা তালিকা আৰু পূৰ্ণ হোৱা prophecy অনুসাৰে ১৯১৪ চনত স্বৰ্গত ঈশ্বৰৰ ৰাজ্যত যীচুক ৰজা নিযুক্ত কৰাৰ সময়ত পূৰ্ণ হল,বাইবেলৰ ঘটনা তালিকা আৰু পূৰ্ণ হোৱা prophecy অনুসাৰে ১৯১৪ চনত স্বৰ্গত ঈশ্বৰৰ ৰাজ্যত যীচুক ৰজা নিযুক্ত কৰাৰ সময়ত পূৰ্ণ হল,trust,trust,joy,True,False,Cleaning Hurt
+What were you expecting বাবা,What were you expecting বাবা,neutral,neutral,joy,True,False,Cleaning Hurt
+চলিত ৯ July তাৰিখে ভাৰতীয় মহাকাশ সংস্থা চমুকৈ ISRO আৰু মাজত স্বাক্ষৰিত MoU আজি প্ৰধানমন্ত্ৰী শ্ৰী নৰেন্দ্ৰ পৌৰহিত্যত অনুষ্ঠিত Cabinet বৈঠকে অনুমোদন প্ৰদান কৰে,চলিত ৯ July তাৰিখে ভাৰতীয় মহাকাশ সংস্থা চমুকৈ ISRO আৰু মাজত স্বাক্ষৰিত MoU আজি প্ৰধানমন্ত্ৰী শ্ৰী নৰেন্দ্ৰ পৌৰহিত্যত অনুষ্ঠিত Cabinet বৈঠকে অনুমোদন প্ৰদান কৰে,trust,trust,anger,True,False,Cleaning Hurt
+দেশৰ স্বাধীনতা দিৱসত ভাষন দিবলৈ প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে citizens ৰ মতামত বিচাৰে,দেশৰ স্বাধীনতা দিৱসত ভাষন দিবলৈ প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে citizens ৰ মতামত বিচাৰে,anger,anger,joy,True,False,Cleaning Hurt

@@ -1,0 +1,39 @@
+text_original,text_cleaned,actual_emotion,predicted_original,predicted_cleaned,original_correct,cleaned_correct,category
+চয়তানে গোটেই পৃথিৱীত roams কৰি ফুৰে অভিযোগ আৰু গ্ৰাস কৰিবলৈ,চয়তানে গোটেই পৃথিৱীত roams কৰি ফুৰে অভিযোগ আৰু গ্ৰাস কৰিবলৈ,anger,joy,joy,False,False,Both Incorrect
+ওপৰ বাৰত থকা clock ক্লিক কৰক আৰু বস্তু বাছক,ওপৰ বাৰত থকা clock ক্লিক কৰক আৰু বস্তু বাছক,anger,joy,joy,False,False,Both Incorrect
+মন মোৰ উৰি গুচি যায় কিজানো পায়ো lost,মন মোৰ উৰি গুচি যায় কিজানো পায়ো lost,anger,joy,joy,False,False,Both Incorrect
+সেইবাবে ৰজাবিলাকে এই warning ৰ প্ৰতি মনোযোগ দি আৰু ইয়াৰ অনুসাৰে চলা অতি আৱশ্যক,সেইবাবে ৰজাবিলাকে এই warning ৰ প্ৰতি মনোযোগ দি আৰু ইয়াৰ অনুসাৰে চলা অতি আৱশ্যক,anger,trust,trust,False,False,Both Incorrect
+আপনি কি নিশ্চিতৰূপে কম্পিউটাৰ পুনৰায় restart কৰোঁতে ইচ্ছুক,আপনি কি নিশ্চিতৰূপে কম্পিউটাৰ পুনৰায় restart কৰোঁতে ইচ্ছুক,joy,anger,anger,False,False,Both Incorrect
+দুয়োটা কথাই পৰস্পৰ contradictory,দুয়োটা কথাই পৰস্পৰ contradictory,anger,neutral,neutral,False,False,Both Incorrect
+সামৰি লোৱা statesdistrictsঃ,সামৰি লোৱা statesdistrictsঃ,anger,trust,joy,False,False,Both Incorrect
+খ ঈশ্বৰৰ বাক্য পঢ়িবৰ নিমিত্তে কিয় selfexamination কৰিব লাগে,খ ঈশ্বৰৰ বাক্য পঢ়িবৰ নিমিত্তে কিয় selfexamination কৰিব লাগে,sadness,anger,joy,False,False,Both Incorrect
+ভাইব্ৰেণ্ট গুজৰাট Summitৰ এই ninth editionলৈ আপোনালোক সদৌটিকে welcome জনাবলৈ পাই মই ধন্য হৈছো,ভাইব্ৰেণ্ট গুজৰাট Summitৰ এই ninth editionলৈ আপোনালোক সদৌটিকে welcome জনাবলৈ পাই মই ধন্য হৈছো,anger,joy,joy,False,False,Both Incorrect
+সৰ্বশেষ updated,সৰ্বশেষ updated,anger,neutral,neutral,False,False,Both Incorrect
+পূৰ্ববৰ্তী,পূৰ্ববৰ্তী,surprise,fear,fear,False,False,Both Incorrect
+এই বিষয়ে বাইবেলে কৈছে দায়ূদে কৰা সেই কৰ্ম্মত যিহোৱাই displeasure পালে,এই বিষয়ে বাইবেলে কৈছে দায়ূদে কৰা সেই কৰ্ম্মত যিহোৱাই displeasure পালে,anger,joy,joy,False,False,Both Incorrect
+তথাপিও shut down কৰা হব,তথাপিও shut down কৰা হব,joy,sadness,anger,False,False,Both Incorrect
+আপোনাৰ বিত্তীয় অৱস্থাৰ improvement ঘটিব,আপোনাৰ বিত্তীয় অৱস্থাৰ improvement ঘটিব,anger,trust,trust,False,False,Both Incorrect
+গুৱাহাটী Medical College আৰু Hospitalত Junior Research Fellow পদ খালী,গুৱাহাটী Medical College আৰু Hospitalত Junior Research Fellow পদ খালী,anger,joy,joy,False,False,Both Incorrect
+হিতোপদেশ ২৫ ১১ লাজকুৰীয়া ব্যক্তিসকলক বুজিবলৈ চেষ্টা কৰক,হিতোপদেশ ২৫ ১১ লাজকুৰীয়া ব্যক্তিসকলক বুজিবলৈ চেষ্টা কৰক,anger,joy,joy,False,False,Both Incorrect
+Error ৰ সম্বাদ,Error ৰ সম্বাদ,anger,sadness,sadness,False,False,Both Incorrect
+Only writing,Only writing,neutral,trust,fear,False,False,Both Incorrect
+মইতো গোটেই city বিচাৰি ফুৰিছো ভাল South Indian খাবলৈ,মইতো গোটেই city বিচাৰি ফুৰিছো ভাল South Indian খাবলৈ,joy,anger,anger,False,False,Both Incorrect
+যিহোৱাত ন্যায় আৰু righteousness ৰ হ্ৰাস পোৱা বুলি কোৱাটো কিয় অযুক্তিসঙ্গত,যিহোৱাত ন্যায় আৰু righteousness ৰ হ্ৰাস পোৱা বুলি কোৱাটো কিয় অযুক্তিসঙ্গত,anger,joy,joy,False,False,Both Incorrect
+ৰাজ্যখনত বহু developmental projects মুকলি কৰে প্ৰধানমন্ত্ৰীগৰাকীয়ে,ৰাজ্যখনত বহু developmental projects মুকলি কৰে প্ৰধানমন্ত্ৰীগৰাকীয়ে,anger,joy,joy,False,False,Both Incorrect
+যীচু ক’লে এই system ৰ end sudden হ’ব we won’t even expect,যীচু ক’লে এই system ৰ end sudden হ’ব we won’t even expect,anger,joy,sadness,False,False,Both Incorrect
+ৰঙিয়াত Citizenship Amendment Billৰ বিৰোধত AASUৰ সমদল,ৰঙিয়াত Citizenship Amendment Billৰ বিৰোধত AASUৰ সমদল,sadness,joy,joy,False,False,Both Incorrect
+স্ক্ৰিন কিবৰ্ডত লঞ্চ হব লগিয়া accessibility events পৰ্যবেক্ষন কৰা ডিমন,স্ক্ৰিন কিবৰ্ডত লঞ্চ হব লগিয়া accessibility events পৰ্যবেক্ষন কৰা ডিমন,anger,sadness,sadness,False,False,Both Incorrect
+অনুপ্ৰয়োগ related মন্তব্য,অনুপ্ৰয়োগ related মন্তব্য,anger,neutral,neutral,False,False,Both Incorrect
+কিন্তু তুমি ঘুৰিঅহাতো মই dont want,কিন্তু তুমি ঘুৰিঅহাতো মই dont want,sadness,joy,joy,False,False,Both Incorrect
+ৰুমী দেৱী Definitely,ৰুমী দেৱী Definitely,joy,neutral,neutral,False,False,Both Incorrect
+আদিবাসী এলেকাত এক হেজাৰ একলব্য আদৰ্শ residential school গঢ়ি তোলাৰ প্রকল্পৰ আওতাত এই বিদ্যালয়খন গঢ়ি তোলা হৈছে,আদিবাসী এলেকাত এক হেজাৰ একলব্য আদৰ্শ residential school গঢ়ি তোলাৰ প্রকল্পৰ আওতাত এই বিদ্যালয়খন গঢ়ি তোলা হৈছে,anger,sadness,joy,False,False,Both Incorrect
+আচল কথাটো নোসোধাকৈয়ে phoneটো থলো,আচল কথাটো নোসোধাকৈয়ে phoneটো থলো,joy,neutral,anger,False,False,Both Incorrect
+অৱশিষ্ট স্থান হ্ৰাস হলে উপেক্ষা কৰাৰ বাবে চিহ্নিত মাউন্ট pointৰ তালিকা,অৱশিষ্ট স্থান হ্ৰাস হলে উপেক্ষা কৰাৰ বাবে চিহ্নিত মাউন্ট pointৰ তালিকা,anger,sadness,joy,False,False,Both Incorrect
+সি once মাকৰ মুখলৈ চাহলে,সি once মাকৰ মুখলৈ চাহলে,anger,neutral,sadness,False,False,Both Incorrect
+তাৰপিচত কেৰাহীত oil দি পনীৰখিনি ৰংচোৱাকৈ ভাজি উঠাই থব,তাৰপিচত কেৰাহীত oil দি পনীৰখিনি ৰংচোৱাকৈ ভাজি উঠাই থব,neutral,joy,joy,False,False,Both Incorrect
+Farmers ৰ অৱস্থা কেনেকুৱা,Farmers ৰ অৱস্থা কেনেকুৱা,anger,anticipation,trust,False,False,Both Incorrect
+মই কেৱল তোমালৈ কৈছো,মই কেৱল তোমালৈ কৈছো,joy,sadness,sadness,False,False,Both Incorrect
+তেখেতৰ উত্তৰ আছিল response অভূতপূৰ্ব,তেখেতৰ উত্তৰ আছিল response অভূতপূৰ্ব,joy,anger,trust,False,False,Both Incorrect
+দেশে বাপুজীৰ ১৫০ সংখ্যক birth anniversary উদযাপনৰ প্ৰস্তুতি,দেশে বাপুজীৰ ১৫০ সংখ্যক birth anniversary উদযাপনৰ প্ৰস্তুতি,anger,joy,joy,False,False,Both Incorrect
+সাতোজনী ঘৈণীয়েকে গাইপতি quickly thread উলিয়াই কাপোৰ ববলৈ লাগি গল,সাতোজনী ঘৈণীয়েকে গাইপতি quickly thread উলিয়াই কাপোৰ ববলৈ লাগি গল,anger,sadness,joy,False,False,Both Incorrect
+নৰ্থ লখিমপুৰ কলেজ উজনি অসমৰ most reputed institute,নৰ্থ লখিমপুৰ কলেজ উজনি অসমৰ most reputed institute,anger,sadness,joy,False,False,Both Incorrect

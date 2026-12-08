@@ -1,0 +1,366 @@
+sentence,actual_emotion_original,predicted_emotion_original,correct_original,actual_emotion_cleaned,predicted_emotion_cleaned,correct_cleaned,prediction_changed,original_correct,cleaned_correct
+শীঘ্ৰেই ইয়াৰ বিৰুদ্ধে action গ্ৰহণ কৰা হব,anger,anger,True,anger,anger,True,False,True,True
+যত এহাল বৈবাহীক দম্পতী নাবল আৰু তেওঁৰ পত্নী Abigail জড়িত আছিল,joy,anger,False,joy,joy,True,True,False,True
+লবলগীয়া precaution,neutral,neutral,True,neutral,neutral,True,False,True,True
+চয়তানে গোটেই পৃথিৱীত roams কৰি ফুৰে অভিযোগ আৰু গ্ৰাস কৰিবলৈ,anger,joy,False,anger,joy,False,False,False,False
+ফাইলসমূহৰ preferences,neutral,neutral,True,neutral,neutral,True,False,True,True
+প্ৰতি district ত আমাৰ staffবিলাক তাহঁতৰ বাবেই ঘুৰি ফুৰে,anger,anger,True,anger,anger,True,False,True,True
+ফ্ৰেঞ্চ পলিনেছিয়াName,neutral,neutral,True,neutral,neutral,True,False,True,True
+ইয়াৰ পিছত image option click কৰাৰ পিছত canvas option ওলাব,sadness,anger,False,sadness,sadness,True,True,False,True
+আনহাতে আহত সকলক local peopleয়ে rescue কৰি hospitalত ভৰ্তি কৰে,anger,anger,True,anger,anger,True,False,True,True
+ওপৰ বাৰত থকা clock ক্লিক কৰক আৰু বস্তু বাছক,anger,joy,False,anger,joy,False,False,False,False
+কিয়নো তেওঁ নগৰৰ চাৰিওফালে বাঁধি আগৰে পৰা security ব্যৱস্থা কৰি ৰাখিছিল,anger,anger,True,anger,joy,False,True,True,False
+উৎস Facebook,disgust,disgust,True,disgust,neutral,False,True,True,False
+ফিলিপে তেওঁক সেই passageটো বুজাই দিলে আৰু যীচুৰ শুভবাৰ্ত্তা প্ৰচাৰ কৰিলে,joy,joy,True,joy,joy,True,False,True,True
+কাৰণ মই ডাক্তৰ নহয়,anger,anger,True,anger,anger,True,False,True,True
+জাপানৰ Defence Minister শ্ৰীযুত ইটছুনৰী অনোডেৰাই আজি PM নৰেন্দ্ৰ মোডীক meet কৰে,anger,anger,True,anger,anger,True,False,True,True
+মই এই ideas আগবঢ়াইছিলো,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+X11 ৰ মতে windowৰ Y অৱস্থান,fear,fear,True,fear,fear,True,False,True,True
+এয়া দত্তৰ personal opinion,anger,anger,True,anger,anger,True,False,True,True
+কিন্তু ইয়াৰ ফলাফল কেনে outcome পোৱা গল,anger,anger,True,anger,anger,True,False,True,True
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+Pentecost ৰ mention আছিল but tone gloomy আছিল,anger,anger,True,anger,anger,True,False,True,True
+গতিকে professor নাগে মোক সেই আলোচনাত present থাকিবলৈ অনুৰোধ জনালে,joy,joy,True,joy,joy,True,False,True,True
+নাছিল কোনো physical excitementও,anger,anger,True,anger,anger,True,False,True,True
+কিন্তু তেওঁলোক আছিল সেইবোৰৰ উপরত,anger,anger,True,anger,anger,True,False,True,True
+মন মোৰ উৰি গুচি যায় কিজানো পায়ো lost,anger,joy,False,anger,joy,False,False,False,False
+প্ৰতিনিধিয়ে মোলৈ সভাসম্বন্ধীয় বাৰ্তাসমূহৰ কপি receive কৰে D,anger,anger,True,anger,anger,True,False,True,True
+তেওঁ কয় যে চৰকাৰে ৬ মাহৰ maternity leave আৰম্ভ কৰিছে,trust,trust,True,trust,joy,False,True,True,False
+সেইবাবে ৰজাবিলাকে এই warning ৰ প্ৰতি মনোযোগ দি আৰু ইয়াৰ অনুসাৰে চলা অতি আৱশ্যক,anger,trust,False,anger,trust,False,False,False,False
+intense fear ৰ সৃষ্টি হৈছে region টোত,fear,fear,True,fear,fear,True,False,True,True
+নগাঁৱত ৯ কেজি brown sugarসহ এজনক গ্ৰেপ্তাৰ,surprise,surprise,True,surprise,surprise,True,False,True,True
+43 TV aspect ratio সংহতি কৰে,anger,anger,True,anger,anger,True,False,True,True
+ততাতৈয়াকৈ আমি এটা team প্ৰেৰণ কৰো,anger,anger,True,anger,joy,False,True,True,False
+সেয়া সঁচাই possibleনে,anger,neutral,False,anger,anger,True,True,False,True
+ৰাজনীতি এতিয়া everywhere,anger,anger,True,anger,anger,True,False,True,True
+সেইয়া আছিল মিছাকথাৰ beginning,anger,anger,True,anger,anger,True,False,True,True
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+অৱশেষত দৰং police,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+কেনীয়ে promised দিছে যে এইখন হৈছে সম্পূৰ্ণৰূপে কমেডী চিনেমা যিখন বন্ধু আৰু পৰিয়ালৰ সৈতে কেইবাবাৰো উপভোগ কৰিব পাৰিব,sadness,sadness,True,sadness,joy,False,True,True,False
+পৰবৰ্তী warning পূৰ্বে,trust,trust,True,trust,trust,True,False,True,True
+দাদাই ৰহস্যমূলক stories লিখিছিল বিস্ময় আলোচনী,anger,neutral,False,anger,anger,True,True,False,True
+মই data বিশ্লেষণ কৰি সেয়া action plan implement কৰিছোঁ,anger,anger,True,anger,anger,True,False,True,True
+বিমানবন্দৰৰ security ৰক্ষীয়ে চলাৱা তালাচীত জব্দ কৰা হয় এই মাৰণাস্ত্ৰ,fear,fear,True,fear,fear,True,False,True,True
+মাধ্যম বগাবিন্দু,neutral,neutral,True,neutral,neutral,True,False,True,True
+চৰক সম্বাদবক্সৰ title,neutral,neutral,True,neutral,neutral,True,False,True,True
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+অৱশেষত দৰং police,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+PPD received হৈছ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+কিন্তু তাৰ চৰিত্ৰৰ radical পৰিৱৰ্তন ঘটে,sadness,anger,False,sadness,sadness,True,True,False,True
+অতীতত হৈ যোৱা সলনি কৰিব নাযায়,surprise,surprise,True,surprise,surprise,True,False,True,True
+তেওঁৰ আজিৰ পৰিস্থিতিৰ বিষয়ে কি comment পাৰি,anger,anger,True,anger,anger,True,False,True,True
+শিক্ষাগত qualificationঃ কৃষি বিজ্ঞানত স্নাতকোত্তৰ ডিগ্ৰী,trust,trust,True,trust,trust,True,False,True,True
+আপনি কি নিশ্চিতৰূপে কম্পিউটাৰ পুনৰায় restart কৰোঁতে ইচ্ছুক,joy,anger,False,joy,anger,False,False,False,False
+সেয়েহে ইয়াক shutdown কৰিব লাগে,anger,anger,True,anger,joy,False,True,True,False
+আপোনাৰ next project কি হব,trust,trust,True,trust,joy,False,True,True,False
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+দুয়োটা কথাই পৰস্পৰ contradictory,anger,neutral,False,anger,neutral,False,False,False,False
+নগাঁৱত ৯ কেজি brown sugarসহ এজনক গ্ৰেপ্তাৰ,surprise,surprise,True,surprise,surprise,True,False,True,True
+presentation ideas আগবঢ়াবলৈ কৰিছোঁ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+অৱশ্যে কোনোদিনে তাইক বেয়া ব্যৱহাৰো কৰি পোৱা নাই,anger,sadness,False,anger,anger,True,True,False,True
+নাগৰিকত্ব সংশোধনী বিধেয়কৰ বিৰুদ্ধে ক্ৰমশঃ intensifying হৈছে আন্দোলন,anger,anger,True,anger,anger,True,False,True,True
+X11 ৰ মতে পৰ্দাত Y অৱস্থান,fear,fear,True,fear,fear,True,False,True,True
+ঈশ্বৰে আমাৰ প্ৰতি care কৰে নে,anger,anger,True,anger,anger,True,False,True,True
+একেধৰণে মই central চৰকাৰকো কৈছিলোঁ,neutral,neutral,True,neutral,neutral,True,False,True,True
+অভিধানৰ source ৰ বাবে প্ৰদৰ্শিত নাম,anger,sadness,False,anger,anger,True,True,False,True
+সামৰি লোৱা statesdistrictsঃ,anger,trust,False,anger,joy,False,True,False,False
+ব্যক্তিগত বিষয়বোৰৰ প্ৰতি থকা ভিন্ন মনোবৃত্তিয়ে কিয় unityৰ বাবে বাধাজনক হোৱা উচিত নহয়,anger,anger,True,anger,anger,True,False,True,True
+Documents অনুসন্ধান,fear,fear,True,fear,fear,True,False,True,True
+কোনো কোনো স্থানত protestে হিংসাত্মক লোৱাও দেখা গৈছে,disgust,disgust,True,disgust,disgust,True,False,True,True
+খ্ৰীষ্টৰ শান্তি তোমালোকৰ হৃদয়ত control কৰক,joy,sadness,False,joy,joy,True,True,False,True
+তাক আমাক tell কৰক,anger,anger,True,anger,anger,True,False,True,True
+প্ৰধানমন্ত্ৰীয়ে এখন ফলক মুকলি কৰি ৬২৪টা আৱাসগৃহৰ নিৰ্মাণ প্ৰকল্পৰো শুভাৰম্ভ কৰে,anger,anger,True,anger,anger,True,False,True,True
+কোনো স্থানত protestে হিংসাত্মক ৰূপ দেখা গৈছে,disgust,disgust,True,disgust,disgust,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+নোহ oppression আৰু unethical জগতত থকা স্বত্বেও এজন ধাৰ্ম্মিকতাৰ preacher আছিল,anger,anger,True,anger,anger,True,False,True,True
+Cannot আহিব,anger,anger,True,anger,anger,True,False,True,True
+এজন Christian ভায়ে হয়তো সত্যত অহাৰ পূৰ্ব্বে এনে এক পৰিয়ালত ডাঙৰ দীঘল হৈছিল যত মদ্যপান কৰা নিষেধ আছিল,anger,anger,True,anger,anger,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+খ ঈশ্বৰৰ বাক্য পঢ়িবৰ নিমিত্তে কিয় selfexamination কৰিব লাগে,sadness,anger,False,sadness,joy,False,True,False,False
+বৃত্তিত তেওঁ businessman,joy,joy,True,joy,joy,True,False,True,True
+মই ভাবোঁ এই কথাবোৰে আচলতে a sense of purpose নতুবা a sense of belonging অনুভৱ কৰিবলৈ বাধ্য কৰায়,trust,trust,True,trust,anger,False,True,True,False
+ইয়াৰ দ্বাৰা দুয়োখন ৰাষ্ট্ৰৰ নাগৰিক benefit পাব,anger,anger,True,anger,anger,True,False,True,True
+কিয় কালিলৈকে মিঠাইৰ দোকানত card বিলোৱা দেখিছিলো,anger,joy,False,anger,anger,True,True,False,True
+Pagebased মাপ নিৰ্ধাৰণ F,anger,anger,True,anger,anger,True,False,True,True
+digital classrooms ছাত্ৰ ছাত্ৰীৰ সকলোক engagement increase কৰিবলৈ gamification strategies ব্যৱহাৰ কৰা হৈছে,trust,trust,True,trust,joy,False,True,True,False
+উৎস Facebook,disgust,disgust,True,disgust,neutral,False,True,True,False
+এই environment কাৰ কাৰণে হৈছে,anger,anger,True,anger,anger,True,False,True,True
+দুৰ্ঘটনাৰ পিছতে ৰাজপথত তীব্ৰ যান jamৰ সৃষ্টি হয়,anger,anger,True,anger,joy,False,True,True,False
+পুনৰায় বিতৰণ কৰা sectorৰ গণনা,anger,sadness,False,anger,anger,True,True,False,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+কিন্তু very soon সকলো পোহৰলৈ আহিব,joy,joy,True,joy,joy,True,False,True,True
+চলাপথাৰস্থিত শহুৰৰ ঘৰলৈ গৈ থকা অৱস্থাত সংঘটিত হয় accident,anger,anger,True,anger,anger,True,False,True,True
+আনকি oppositionসকলেও স্বীকাৰ কৰিলে যে ঈশ্বৰৰ বাক্যৰ শিপা গোটেই ৰোমান সম্ৰাজ্যত ব্যপি গল,anger,joy,False,anger,anger,True,True,False,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+ইয়াৰ অৰ্থ এইটোনে যে ঈশ্বৰৰ বিষয়ে চমূৱেলৰ অলপমাত্ৰাতহে knowledge আছিল,anger,anger,True,anger,anger,True,False,True,True
+Payment deadline টো মনত ৰাখিব,anger,anger,True,anger,joy,False,True,True,False
+অবৈধ file,disgust,disgust,True,disgust,disgust,True,False,True,True
+তেনে ক্ষেত্ৰত ছবিজগতত ইয়াৰ কেনে ধৰণৰ impact পৰিছে বুলি ভাবিছে,anger,anger,True,anger,anger,True,False,True,True
+No option নোহোৱাত পৰিলোঁ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+কম্পিউটাৰ থকা গ্ৰামাঞ্চলৰ household ৪৪%,anger,anger,True,anger,anger,True,False,True,True
+Keyboard ব্যৱহাৰ কৰা,sadness,sadness,True,sadness,sadness,True,False,True,True
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+ইয়াৰ লগত জড়িত থাকে massive amount of responsibility,joy,anger,False,joy,joy,True,True,False,True
+কিন্তু প্ৰকৃততে তেওঁলোকে কেনেধৰণৰ suggestion প্ৰদান কৰে,joy,sadness,False,joy,joy,True,True,False,True
+মথি ৪ ⁠ ৮ ১০ ২২ ⁠ ১৭ ২১ যোহন ৬ ⁠ ১৫ যীচুৱে বজাই ৰাখা ity আনৰ লাভৰ হকে কাৰ্য্য কৰিবলৈ বাধা নিদিলে,anger,anger,True,anger,sadness,False,True,True,False
+তেওঁলোকে protein intake ওপৰতো বহু focus কৰে,joy,joy,True,joy,joy,True,False,True,True
+তাকো talent pool ৰ এক প্ৰয়াস,neutral,neutral,True,neutral,anger,False,True,True,False
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+মোক please ক্ষমা কৰি দে নিকু,anger,anger,True,anger,anger,True,False,True,True
+Should we be influence by news media,surprise,surprise,True,surprise,surprise,True,False,True,True
+সি আমাৰ অসিদ্ধ শৰীৰত বাস কৰা evil বিচাৰধাৰাসমূহ নহয়,sadness,sadness,True,sadness,sadness,True,False,True,True
+কিন্তু Indiaএcautious optimism বজাই ৰাখিব লাগিব,anger,anger,True,anger,anger,True,False,True,True
+আমি নৈৰ পাৰত এটা clean up drive organize কৰিছিলোঁ,joy,joy,True,joy,joy,True,False,True,True
+Plasma ৰ কাৰণে scripting ভাষাৰ expansion,anger,neutral,False,anger,anger,True,True,False,True
+High cholesterol এতিয়া country biggest health issues ভিতৰত এটা,anger,anger,True,anger,trust,False,True,True,False
+ইয়াত Jesus peace vibes,trust,trust,True,trust,fear,False,True,True,False
+আপোনাৰ বিশ্বাসী মানুহ definitely আপোনাৰ আশে পাশে থাকে,trust,trust,True,trust,joy,False,True,True,False
+ভাইব্ৰেণ্ট গুজৰাট Summitৰ এই ninth editionলৈ আপোনালোক সদৌটিকে welcome জনাবলৈ পাই মই ধন্য হৈছো,anger,joy,False,anger,joy,False,False,False,False
+ICNS file ডিকোড কৰিব নোৱাৰি,joy,joy,True,joy,joy,True,False,True,True
+ধৰ্মীয় বিশ্বাস থকা লোকসকলে painful পৰিস্থিতিৰ সন্মুখীন হ’বলগীয়া হৈছে,anger,anger,True,anger,anger,True,False,True,True
+তেৱোঁ ফূৰ্তিবাজ মানুহ fun,anger,neutral,False,anger,anger,True,True,False,True
+সৰ্বশেষ updated,anger,neutral,False,anger,neutral,False,False,False,False
+Documents অনুসন্ধান,fear,fear,True,fear,fear,True,False,True,True
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+Session সংৰক্ষণ,fear,fear,True,fear,fear,True,False,True,True
+আমাৰ আত্মাৰ sword কেনেকৈ আধ্যাত্মিক যুদ্ধত সহায় কৰিব পাৰে,joy,joy,True,joy,joy,True,False,True,True
+দেশৰ নেতৃত্ব বহন কৰা সহজ task নহয়,sadness,sadness,True,sadness,sadness,True,False,True,True
+ই ICC International Cricket Council ৰো সদস্য,anger,joy,False,anger,anger,True,True,False,True
+মানসিক শান্তিৰ বাবে আপুনি পৰিয়ালৰ সৈতে pilgrimageলৈ যাত্ৰা কৰিব পাৰে,sadness,sadness,True,sadness,sadness,True,False,True,True
+HTTP কি’ Server,neutral,neutral,True,neutral,neutral,True,False,True,True
+তেওঁলোকৰ কোনো bad intention অৱশ্যে নাছিল,disgust,disgust,True,disgust,disgust,True,False,True,True
+পূৰ্ববৰ্তী,surprise,fear,False,surprise,fear,False,False,False,False
+অবৈধ file,disgust,disgust,True,disgust,disgust,True,False,True,True
+এই বিষয়ে বাইবেলে কৈছে দায়ূদে কৰা সেই কৰ্ম্মত যিহোৱাই displeasure পালে,anger,joy,False,anger,joy,False,False,False,False
+নগাঁৱত ৯ কেজি brown sugarসহ এজনক গ্ৰেপ্তাৰ,surprise,surprise,True,surprise,surprise,True,False,True,True
+মানুহবোৰ peaceloving,neutral,neutral,True,neutral,neutral,True,False,True,True
+After,neutral,neutral,True,neutral,neutral,True,False,True,True
+আহত সকলক ততাতৈয়াকৈ প্ৰেৰণ কৰা হয় hospitalলৈ,anger,anger,True,anger,anger,True,False,True,True
+অন্য application,anger,anger,True,anger,anger,True,False,True,True
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+যিহোৱাই কৰা বেছিভাগ মহান worksই আজ্ঞাকাৰী মানৱজাতিক মচীহ ৰাজ্য শাসনৰ দ্বাৰা আশীৰ্ব্বাদ কৰা তেওঁৰ অনন্ত কালৰ যি অভিপ্ৰায়ৰ সৈতে জড়িত আছে,joy,sadness,False,joy,joy,True,True,False,True
+অবৈধ file,disgust,disgust,True,disgust,disgust,True,False,True,True
+তথাপিও shut down কৰা হব,joy,sadness,False,joy,anger,False,True,False,False
+মাতৃ দুগ্ধ বেংক serviceই মাতৃসকলক নৱজাতক পুষ্টিৰ উৎসৰ বিকল্প প্ৰদান কৰে,anger,anger,True,anger,anger,True,False,True,True
+Data,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+LaTeX ৰ কাৰণে আলোকপাত কৰা,anger,sadness,False,anger,anger,True,True,False,True
+এনক্লোসড KCharselect Unicode block name,fear,fear,True,fear,fear,True,False,True,True
+ঘটনাৰ description মতে তি আৰ,anger,anger,True,anger,trust,False,True,True,False
+Bokajan ত married মহিলাই suicide কৰিছিল বিষাদ কিন্তু ঘটনা শক্তিশালী,sadness,sadness,True,sadness,sadness,True,False,True,True
+Type=Link desktop প্ৰৱিষ্টিৰৰ ক্ষেত্ৰত ফাইলৰ URI উল্লেখ কৰা সম্ভৱ নহয়,sadness,sadness,True,sadness,sadness,True,False,True,True
+তীৰ্থযাত্ৰা কিয় করি,anger,anger,True,anger,anger,True,False,True,True
+নাগৰিকত্ব সংশোধনী বিধেয়ক বাতিলৰ দাবীত উত্তাল মৰিগাঁও,trust,trust,True,trust,trust,True,False,True,True
+মগজুৰ ভিতৰত হোৱা mental battleটো অতি কঠিন আছিল,anger,anger,True,anger,joy,False,True,True,False
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+বিজেপি কৰ্মীৰ বিৰুদ্ধে rape ৰ অভিযোগ,anger,anger,True,anger,anger,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+উৎস Facebook,disgust,disgust,True,disgust,neutral,False,True,True,False
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+No option নোহোৱাত পৰিলোঁ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+আপোনাৰ বিত্তীয় অৱস্থাৰ improvement ঘটিব,anger,trust,False,anger,trust,False,False,False,False
+গুৱাহাটী Medical College আৰু Hospitalত Junior Research Fellow পদ খালী,anger,joy,False,anger,joy,False,False,False,False
+২৬ মাৰ্চত অভিনেতাজনে নিজৰ YouTube channel regarding অনুৰাগীসকলক inform কৰিছিল,joy,joy,True,joy,joy,True,False,True,True
+ধুবুৰীতো পালন কৰা হয় Gandhi Jayanti,anger,sadness,False,anger,anger,True,True,False,True
+অবৈধ file,disgust,disgust,True,disgust,disgust,True,False,True,True
+হিতোপদেশ ২৫ ১১ লাজকুৰীয়া ব্যক্তিসকলক বুজিবলৈ চেষ্টা কৰক,anger,joy,False,anger,joy,False,False,False,False
+intense fear ৰ সৃষ্টি হৈছে region টোত,fear,fear,True,fear,fear,True,False,True,True
+ইয়ে মোৰ personal experience আগবঢ়াইছে,joy,joy,True,joy,joy,True,False,True,True
+বংগৰ তৃণমূল কংগ্ৰেছৰ বিধায়ক সব্যসাচী দত্তৰ যোগদান,trust,trust,True,trust,anger,False,True,True,False
+যিহোৱাত ভাৰসা ৰাখাটো কোনো সামান্য issue নহয়,sadness,sadness,True,sadness,joy,False,True,True,False
+নাগৰিকত্ব সংশোধনী বিধেয়কৰ বিৰোধিতাৰে ৰাজ্যজুৰি তীব্ৰ movement গঢ়ি তোলা হৈছিল,anger,anger,True,anger,anger,True,False,True,True
+তেওঁলোকৰ পৰা আৰক্ষীয়ে দুখন bike আৰু সাতটা mobile phone কেতবোৰ নথিপত্ৰ জব্দ কৰে,disgust,disgust,True,disgust,disgust,True,False,True,True
+ATA SMART তথ্য প্ৰাপ্ত হলে device নিদ্ৰিত অৱস্থাৰ পৰা সক্ৰিয়,anger,anger,True,anger,anger,True,False,True,True
+security আপডেইটসমূহ বাছক,fear,fear,True,fear,fear,True,False,True,True
+আনকি ই পাপৰ পৰা repentance পোৱাত এক মুখ্য ভূমিকা আদায় কৰিলে,anger,anger,True,anger,joy,False,True,True,False
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+ছেমিত প্ৰৱেশৰ বাবে পাকিস্তানে বাকী থকা দুখন খেলত win হব লাগিব,anger,anger,True,anger,anger,True,False,True,True
+শিক্ষক অবিহনে society গঠন অসম্ভৱ,fear,fear,True,fear,fear,True,False,True,True
+শাস্ত্ৰভিত্তিক Q&A session done,neutral,neutral,True,neutral,neutral,True,False,True,True
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+যিহোৱাই তেওঁৰ সকলো servantsক প্ৰেম কৰে,anger,anger,True,anger,anger,True,False,True,True
+উইজেট column,surprise,surprise,True,surprise,neutral,False,True,True,False
+গাওঁবাসী প্ৰধানকৈ agricultural কামত জড়িত,anger,anger,True,anger,anger,True,False,True,True
+সম্প্ৰতি ৰঙিয়া policeয়ে ঘটনা তদন্ত অৱ্যহত ৰাখিছে,fear,fear,True,fear,fear,True,False,True,True
+আতৰাব পৰা মাধ্যমত থকা filenames যি ইয়াক এটা চফ্টৱেৰ উৎস হিচাপে ধাৰ্য্য কৰে,anger,anger,True,anger,anger,True,False,True,True
+security আপডেইটসমূহ বাছক,fear,fear,True,fear,fear,True,False,True,True
+মই এই ideas আগবঢ়াইছিলো,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+নগাঁৱত ৯ কেজি brown sugarসহ এজনক গ্ৰেপ্তাৰ,surprise,surprise,True,surprise,surprise,True,False,True,True
+Check layout হিচাপে p,anger,anger,True,anger,joy,False,True,True,False
+shooting থাকিলে অৱশ্যে shooting খোৱা হয়,disgust,disgust,True,disgust,disgust,True,False,True,True
+Error ৰ সম্বাদ,anger,sadness,False,anger,sadness,False,False,False,False
+ৰ কাৰণে pair অনুৰোধ,anger,sadness,False,anger,anger,True,True,False,True
+মই এই ideas আগবঢ়াইছিলো,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+Only writing,neutral,trust,False,neutral,fear,False,True,False,False
+কিন্তু একো do নোৱাৰিলোঁ তাৰ কাৰণে,anger,joy,False,anger,anger,True,True,False,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+Sonowalএ ঘোষণা কৰিলে,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+ব্যৱহাৰৰ উদ্দেশ্যে চিহ্নিত database,trust,trust,True,trust,joy,False,True,True,False
+মইতো গোটেই city বিচাৰি ফুৰিছো ভাল South Indian খাবলৈ,joy,anger,False,joy,anger,False,False,False,False
+PPD received হৈছ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+অন কৰক আপুনি সম্পূৰ্ণ screen বিচাৰে নে কেৱল বৰ্তমান উইন্ডো শীৰ্ষক flash কৰাব বিচাৰে,joy,joy,True,joy,joy,True,False,True,True
+OEM format management ব্যৱস্থা,trust,trust,True,trust,trust,True,False,True,True
+মিটাডাটাৰ পৰীক্ষাৰ নথিপত্ৰ Comment,disgust,disgust,True,disgust,disgust,True,False,True,True
+Self operated VPN system automation ase bro,anger,neutral,False,anger,anger,True,True,False,True
+যিহোৱাত ন্যায় আৰু righteousness ৰ হ্ৰাস পোৱা বুলি কোৱাটো কিয় অযুক্তিসঙ্গত,anger,joy,False,anger,joy,False,False,False,False
+দক্ষতা বিকাশ আৰু Industry মন্ত্ৰালয়ৰ ৰাজ্যিক মন্ত্ৰী,trust,trust,True,trust,trust,True,False,True,True
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+ৰাজ্যখনত বহু developmental projects মুকলি কৰে প্ৰধানমন্ত্ৰীগৰাকীয়ে,anger,joy,False,anger,joy,False,False,False,False
+অসমৰ পৰৱৰ্তী Chief Secretary হব কুমাৰ সঞ্জয় কৃষ্ণ,anger,anger,True,anger,anger,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+তামিলনাডুত আজি ১২ টা ডাকঘৰ passport সেৱা কেন্দ্ৰ মুকলি কৰিও মই অত্যন্ত সুখ অনুভৱ কৰিছো,joy,anger,False,joy,joy,True,True,False,True
+জীৱনটো হেৰুওৱাৰ ভয়ত আকুল হৈ পৰিছিলোঁ,anger,anger,True,anger,anger,True,False,True,True
+বিমানবন্দৰৰ security ৰক্ষীয়ে চলাৱা তালাচীত জব্দ কৰা হয় এই মাৰণাস্ত্ৰ,fear,fear,True,fear,fear,True,False,True,True
+যীচু ক’লে এই system ৰ end sudden হ’ব we won’t even expect,anger,joy,False,anger,sadness,False,True,False,False
+our উদ্দীপনা the light guides us through darkness,neutral,neutral,True,neutral,neutral,True,False,True,True
+tree পৰা valuable medicine প্ৰাপ্ত কৰা হয়,sadness,sadness,True,sadness,sadness,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+প্ৰধানমন্ত্ৰীয়ে লগতে কয় যে ৰিয়েল ইষ্টেট ৰেগুলেটৰী অথৰিটি চমুকৈ RERAই গ্ৰাহক আৰু ৰিয়েল ইষ্টেট ডেভেলপাৰসকলৰ মাজৰ সম্পৰ্ক শক্তিশালী কৰি তুলিছে,anger,anger,True,anger,joy,False,True,True,False
+ৰঙিয়াত Citizenship Amendment Billৰ বিৰোধত AASUৰ সমদল,sadness,joy,False,sadness,joy,False,False,False,False
+স্ক্ৰিন কিবৰ্ডত লঞ্চ হব লগিয়া accessibility events পৰ্যবেক্ষন কৰা ডিমন,anger,sadness,False,anger,sadness,False,False,False,False
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+তাতে তাৰ fever হল,anger,anger,True,anger,anger,True,False,True,True
+Thailand ৰ final ত defeated Sindhu,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+আয়োগে ৰাজ্যসমূহক তেওঁলোকৰ advice ১৮ মাহৰ ভিতৰত দাঙি ধৰিব,anger,anger,True,anger,anger,True,False,True,True
+শুভ প্ৰাপ্তি,surprise,surprise,True,surprise,neutral,False,True,True,False
+Citizenship Amendment Billৰ বিৰুদ্ধে উত্তৰপূৰ্বাঞ্চলত তীব্ৰ protest,anger,anger,True,anger,anger,True,False,True,True
+bad নষ্ট হৈছে পৰিবেশ,disgust,disgust,True,disgust,disgust,True,False,True,True
+মুখ্যমন্ত্ৰীৰে বৈঠকত কি কলে PM মোদীয়ে,anger,anger,True,anger,anger,True,False,True,True
+অন্য কোনো software ৰ ইয়াৰ প্ৰয়োজন নহয়,anger,sadness,False,anger,anger,True,True,False,True
+অৱস্থা,fear,fear,True,fear,fear,True,False,True,True
+আপোনাৰ তাৰ পৰা,anger,anger,True,anger,anger,True,False,True,True
+শিক্ষক অবিহনে society গঠন অসম্ভৱ,fear,fear,True,fear,fear,True,False,True,True
+Poptৰ ক্ষেত্ৰত প্ৰযোজ্য বিকল্পৰ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+গীত ২৬ ⁠ ৪ এইহেতুকে পাঁচনি পৌলে warn কৰি এইদৰে কৈছিল,anger,anger,True,anger,anger,True,False,True,True
+মূদ্ৰক নিশ্চিতৰূপে remove হব,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+জাপানৰ Defence Minister শ্ৰীযুত ইটছুনৰী অনোডেৰাই আজি PM নৰেন্দ্ৰ মোদীক meet কৰে,anger,anger,True,anger,anger,True,False,True,True
+শিক্ষক অবিহনে society গঠন অসম্ভৱ,fear,fear,True,fear,fear,True,False,True,True
+তেওঁলোকৰ পৰা আৰক্ষীয়ে দুখন bike আৰু সাতটা mobile phone কেতবোৰ নথিপত্ৰ জব্দ কৰে,disgust,disgust,True,disgust,disgust,True,False,True,True
+wow ইমান angry,anger,anger,True,anger,anger,True,False,True,True
+মোক এইবোৰ কথা কিয় telling আছ,anger,anger,True,anger,anger,True,False,True,True
+জনকৰ পিতৃৰ নাম আছিল Hrsvroma।,anger,anger,True,anger,anger,True,False,True,True
+মূদ্ৰক নিশ্চিতৰূপে remove হব,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+বিমানবন্দৰৰ security ৰক্ষীয়ে চলাৱা তালাচীত জব্দ হয় এই মাৰণাস্ত্ৰ,fear,fear,True,fear,fear,True,False,True,True
+Communication error,sadness,sadness,True,sadness,sadness,True,False,True,True
+মই তম্ভিবই could নোৱৰিলোঁ,neutral,neutral,True,neutral,neutral,True,False,True,True
+যিহোৱাৰ উচ্চ স্থান আৰু আচৰিত কাৰ্য্যবোৰৰ প্ৰতি কৃতজ্ঞতা দেখুৱাই কৰা বহুতো prayer বাইবেলত লিপিবদ্ধ কৰা হৈছে,joy,sadness,False,joy,joy,True,True,False,True
+তেখেতৰ father ৰ নাম Kamal Chandra Goswami আৰু mother ৰ নাম Lakhimi Goswami,anger,anger,True,anger,anger,True,False,True,True
+আপুনি যি choice কৰে সেয়া সত্যতে Jehovahৰ বাবে চিন্তাৰ বিষয়নে,anger,anger,True,anger,joy,False,True,True,False
+ধৰাজনীলৈও moved নৰলোঁ আনকি,anger,anger,True,anger,anger,True,False,True,True
+Session সংৰক্ষণ,fear,fear,True,fear,fear,True,False,True,True
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+নগাঁৱত ৯ কেজি brown sugarসহ এজনক গ্ৰেপ্তাৰ,surprise,surprise,True,surprise,surprise,True,False,True,True
+পূৰ্ববৰ্তী,surprise,fear,False,surprise,fear,False,False,False,False
+ছাও তোম এন্ড principal,neutral,neutral,True,neutral,neutral,True,False,True,True
+Pollution নিয়ন্ত্ৰণ,fear,fear,True,fear,neutral,False,True,True,False
+অনুপ্ৰয়োগ related মন্তব্য,anger,neutral,False,anger,neutral,False,False,False,False
+মই everyday তোক অকলে এৰি থৈ দূৰলৈ যাওঁ,anger,neutral,False,anger,anger,True,True,False,True
+as a result তথ্যখিনি ছবি video audio লিখিত বাৰ্তা বা আন বেলেগ যি ৰূপতেই নাথাকক কিয়,anger,anger,True,anger,anger,True,False,True,True
+Film production,neutral,neutral,True,neutral,trust,False,True,True,False
+তেওঁৰ পিতৃৰ নাম আছিল Krishnanath মহন্ত,anger,anger,True,anger,anger,True,False,True,True
+কিয় তেনেদৰে mentioned কৰিছে,anger,anger,True,anger,anger,True,False,True,True
+Beijing কয় যত হেঁচা powerfully উঠি আহে China,anger,anger,True,anger,anger,True,False,True,True
+now ভাত ৰান্ধগৈ,neutral,neutral,True,neutral,neutral,True,False,True,True
+সঁজুলিৰ output,neutral,neutral,True,neutral,neutral,True,False,True,True
+তেতিয়া মুখ্যমন্ত্ৰী বোধকৰো প্ৰয়াত শৰৎসিংহ আছিল,trust,trust,True,trust,trust,True,False,True,True
+উইজেট column,surprise,surprise,True,surprise,neutral,False,True,True,False
+হিমাচল প্ৰদেশ বিজেপি চৰকাৰৰ শক্তি মন্ত্ৰী অনিল শৰ্মাৰ resignation,anger,anger,True,anger,anger,True,False,True,True
+Session সংৰক্ষণ,fear,fear,True,fear,fear,True,False,True,True
+কংগ্ৰেছ কৰ্মীসকলে slogan দি ৰাজপথ উত্তাল কৰে,anger,anger,True,anger,anger,True,False,True,True
+Data,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+তেখেতে যেনেদৰে ইচ্ছা কৰে তেনেদৰে use কৰিব পাৰিব,anger,joy,False,anger,anger,True,True,False,True
+সঁজুলিৰ output,neutral,neutral,True,neutral,neutral,True,False,True,True
+অৱশেষত দৰং police,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+kernel অংশ,sadness,sadness,True,sadness,sadness,True,False,True,True
+তইহে মোক একো নকৱ,anger,sadness,False,anger,anger,True,True,False,True
+স্বচ্ছ শক্তি খণ্ডত gas নিৰ্ভৰ অর্থনীতিৰ ভূমিকাৰ কথা ব্যাখ্যা কৰি প্ৰধানমন্ত্রীয়ে কয় যে স্বচ্ছ শক্তি খণ্ডৰ ক্ষেত্ৰত সামগ্রিক solution দিয়াত চিটী গেছ বিতৰণ ব্যৱস্থাই গুৰুত্বপূর্ণ ভূমিকা পালন কৰিব,anger,anger,True,anger,joy,False,True,True,False
+অন্তৰ্গামী কলৰ sound,neutral,neutral,True,neutral,neutral,True,False,True,True
+কিন্তু তুমি ঘুৰিঅহাতো মই dont want,sadness,joy,False,sadness,joy,False,False,False,False
+শক্তি ব্যৱস্থাপনা monitoring,anger,surprise,False,anger,anger,True,True,False,True
+অবৈধ file,disgust,disgust,True,disgust,disgust,True,False,True,True
+যোচেফে Passover পালন কৰিবলৈ তেওঁৰ পৰিয়ালটোক যিৰূচালেমলৈ লৈ গৈছিল,joy,sadness,False,joy,joy,True,True,False,True
+তেওঁলোকৰ কোনো bad intention অৱশ্যে নাছিল,disgust,disgust,True,disgust,disgust,True,False,True,True
+খ ঈশ্বৰে prophet হগ্‌গয়ৰ যোগেদি কেনেধৰণৰ বাৰ্ত্তাক বৰ্ণনা কৰিছিল,trust,trust,True,trust,trust,True,False,True,True
+মই সৰুকৈ কলেও hear কৰিম নহয়,anger,sadness,False,anger,anger,True,True,False,True
+২ পিতৰ ৩ ⁠ ৯ মনকৰক যে ঈশ্বৰে আপোনাৰ আৰু খ্ৰীষ্টান congregation ৰ সদস্যসকলৰ প্ৰতি দীৰ্ঘ সহিষ্ণু,trust,trust,True,trust,trust,True,False,True,True
+ৰুমী দেৱী Definitely,joy,neutral,False,joy,neutral,False,False,False,False
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+আদিবাসী এলেকাত এক হেজাৰ একলব্য আদৰ্শ residential school গঢ়ি তোলাৰ প্রকল্পৰ আওতাত এই বিদ্যালয়খন গঢ়ি তোলা হৈছে,anger,sadness,False,anger,joy,False,True,False,False
+আচল কথাটো নোসোধাকৈয়ে phoneটো থলো,joy,neutral,False,joy,anger,False,True,False,False
+মোৰ ক্ষেত্ৰতো exception হোৱা নাছিল,anger,joy,False,anger,anger,True,True,False,True
+Beta news,surprise,surprise,True,surprise,surprise,True,False,True,True
+অৱশিষ্ট স্থান হ্ৰাস হলে উপেক্ষা কৰাৰ বাবে চিহ্নিত মাউন্ট pointৰ তালিকা,anger,sadness,False,anger,joy,False,True,False,False
+সি once মাকৰ মুখলৈ চাহলে,anger,neutral,False,anger,sadness,False,True,False,False
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+তুমিও goal পূৰণৰ ideas পরিবর্তন লাগিব,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+তাৰপিচত কেৰাহীত oil দি পনীৰখিনি ৰংচোৱাকৈ ভাজি উঠাই থব,neutral,joy,False,neutral,joy,False,False,False,False
+সঁজুলিৰ output,neutral,neutral,True,neutral,neutral,True,False,True,True
+Managed কৰা হৈছে সিহঁতক,sadness,sadness,True,sadness,sadness,True,False,True,True
+বহল দৃষ্টিৰে চালে কব পাৰি যে ইয়াৰ positive impact revolutionary,anger,anger,True,anger,anger,True,False,True,True
+শেষত আপোনাৰ হাতত থাকেগৈ আপোনাৰ belief আপোনাৰ নিজৰ deep emotions,trust,trust,True,trust,trust,True,False,True,True
+একো to do লগিয়া নাই,sadness,sadness,True,sadness,sadness,True,False,True,True
+Farmers ৰ অৱস্থা কেনেকুৱা,anger,anticipation,False,anger,trust,False,True,False,False
+No option নোহোৱাত পৰিলোঁ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+digital classrooms ছাত্ৰীৰ সকলোক engagement কৰিবলৈ strategies ব্যৱহাৰ কৰা হৈছে,trust,trust,True,trust,sadness,False,True,True,False
+GSAT11 মহাকাশ যানৰ বাবে সেৱা launch আৰু প্ৰাৰম্ভিক কৰ্মাৰম্ভৰ বাবে অনুমোদন,trust,trust,True,trust,trust,True,False,True,True
+তেওঁলোকক ইয়াতকৈ অধিক whatৰ আৱশ্যকতা আছিল,anger,anger,True,anger,anger,True,False,True,True
+বিমানবন্দৰৰ security ৰক্ষীয়ে চলাৱা তালাচীত জব্দ কৰা হয় এই মাৰণাস্ত্ৰ,fear,fear,True,fear,fear,True,False,True,True
+মই কেৱল তোমালৈ কৈছো,joy,sadness,False,joy,sadness,False,False,False,False
+তাৰ guarantee দিব পাৰিবনে চৰকাৰে,anger,anger,True,anger,anger,True,False,True,True
+তেওঁৱেই Minister,neutral,neutral,True,neutral,neutral,True,False,True,True
+সম্মিলনত সমগ্ৰ ৰাজ্যৰ পৰা তিন শতাধিক প্ৰতিনিধিয়ে participate কৰে,anger,joy,False,anger,anger,True,True,False,True
+WBMP image,neutral,neutral,True,neutral,neutral,True,False,True,True
+Required dependency documentৰ নাম নিৰ্ধাৰণ কৰক,anger,anger,True,anger,anger,True,False,True,True
+ঘটনাটোৱে shocked গল সমগ্ৰ দেশ,anger,trust,False,anger,anger,True,True,False,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+and আন এচৰু পানীত vegetables পেলাই দিবি,anger,anger,True,anger,anger,True,False,True,True
+উৎস Facebook,disgust,disgust,True,disgust,neutral,False,True,True,False
+মাজুলীত সমূহীয়া মুণ্ডনেৰে নাগৰিকত্ব সংশোধনী বিধেয়কৰ প্ৰতিবাদ,anger,anger,True,anger,anger,True,False,True,True
+যিহেতু যিহোৱাই তেনে বিচৰাৰ বাবে এজন খ্ৰীষ্টানে তেওঁবিলাকৰ অধীন হয় এতিয়াও English সলনি নকৰা ভাল,anger,anger,True,anger,anger,True,False,True,True
+সংৰক্ষণ,fear,fear,True,fear,fear,True,False,True,True
+পৰৱৰ্তী articleত কোৱা হব,sadness,sadness,True,sadness,trust,False,True,True,False
+আপোনাৰ email formatting পঢ়িবলে কঠিন আছিল,anger,anger,True,anger,anger,True,False,True,True
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+কিন্ত নহল,anger,anger,True,anger,anger,True,False,True,True
+ৰিঅ অলিম্পিকলৈ প্ৰস্তুতি চলাই থকা athleteক সময়মতে উন্নত মানদণ্ডৰ খাদ্য যোগান ধৰিবলৈ ক্ৰীড়া মন্ত্ৰী সৰ্বানন্দ সোণোৱালৰ নিৰ্দেশ জাৰি,anger,anger,True,anger,anger,True,False,True,True
+কিন্তু ধনজিতক এতিয়া কত found যায়,anger,anger,True,anger,anger,True,False,True,True
+কোনোেও চিনিব নোৱাৰাকৈ daponখনে,neutral,neutral,True,neutral,neutral,True,False,True,True
+নগাঁৱৰ পুৰণিগুদামত নাগৰিকত্ব সংশোধনী বিধেয়কৰ বিৰুদ্ধে প্ৰতিবাদ,anger,anger,True,anger,anger,True,False,True,True
+security আপডেইটসমূহ বাছক,fear,fear,True,fear,fear,True,False,True,True
+PIN সংক্ৰান্ত options,sadness,sadness,True,sadness,sadness,True,False,True,True
+মোক ইয়ালৈ invite কৰি অনাৰ বাবে thank you I hope discussion goes well,anger,anger,True,anger,anger,True,False,True,True
+received হৈছ,anticipation,anticipation,True,anticipation,trust,False,True,True,False
+Session সংৰক্ষণ,fear,fear,True,fear,fear,True,False,True,True
+তেখেতৰ উত্তৰ আছিল response অভূতপূৰ্ব,joy,anger,False,joy,trust,False,True,False,False
+Absolutely not,neutral,neutral,True,neutral,neutral,True,False,True,True
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+hypertexttransferprotocol প্ৰক্সিৰ ক্ষেত্ৰে অনুমোদনেৰ জন্য প্ৰযোজ্য password,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+তাৰ লগত ছোৱালীজনী was নাছিল,anger,anger,True,anger,anger,True,False,True,True
+পূৰ্বৰ Congressৰ,surprise,surprise,True,surprise,neutral,False,True,True,False
+দেশে বাপুজীৰ ১৫০ সংখ্যক birth anniversary উদযাপনৰ প্ৰস্তুতি,anger,joy,False,anger,joy,False,False,False,False
+Shipbuildingৰ ওপৰিও নোহে বিশ্বাসী হৈ এজন preacher হিচাপে ঈশ্বৰৰ সেৱা কৰিছিল,anger,anger,True,anger,anger,True,False,True,True
+বাইবেলৰ ঘটনা তালিকা আৰু পূৰ্ণ হোৱা prophecy অনুসাৰে ১৯১৪ চনত স্বৰ্গত ঈশ্বৰৰ ৰাজ্যত যীচুক ৰজা নিযুক্ত কৰাৰ সময়ত পূৰ্ণ হল,trust,trust,True,trust,joy,False,True,True,False
+আমি সেই warning অনুসাৰে কাৰ্য্য কৰিছোঁনে,joy,trust,False,joy,joy,True,True,False,True
+তেওঁলোকৰ পৰা আৰক্ষীয়ে দুখন bike আৰু সাতটা phone সহ জব্দ কৰে,disgust,disgust,True,disgust,disgust,True,False,True,True
+কিন্তু তাৰো কোনো ফলাফল তেওঁলোক নাপালে,anger,anger,True,anger,anger,True,False,True,True
+চূড়ান্ত মিছলীয়া Prime Minister নৰেন্দ্ৰ মোডী,anger,anger,True,anger,anger,True,False,True,True
+মূদ্ৰক নিশ্চিতৰূপে remove হব,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+সাতোজনী ঘৈণীয়েকে গাইপতি quickly thread উলিয়াই কাপোৰ ববলৈ লাগি গল,anger,sadness,False,anger,joy,False,True,False,False
+What were you expecting বাবা,neutral,neutral,True,neutral,joy,False,True,True,False
+নৰ্থ লখিমপুৰ কলেজ উজনি অসমৰ most reputed institute,anger,sadness,False,anger,joy,False,True,False,False
+এগৰাকী partner হওক,anger,neutral,False,anger,anger,True,True,False,True
+চলিত ৯ July তাৰিখে ভাৰতীয় মহাকাশ সংস্থা চমুকৈ ISRO আৰু মাজত স্বাক্ষৰিত MoU আজি প্ৰধানমন্ত্ৰী শ্ৰী নৰেন্দ্ৰ পৌৰহিত্যত অনুষ্ঠিত Cabinet বৈঠকে অনুমোদন প্ৰদান কৰে,trust,trust,True,trust,anger,False,True,True,False
+PPD received হৈছ,anticipation,anticipation,True,anticipation,anticipation,True,False,True,True
+যুৱতীৰ obscene ফটো upload কৰি যুৱক গ্ৰেপ্তাৰ,anger,anger,True,anger,anger,True,False,True,True
+Plasmaৰ কাৰণে scripting languageৰ extension,anger,neutral,False,anger,anger,True,True,False,True
+লেখক BJPৰ ৰাজ্যিক মুখপাত্র,anger,trust,False,anger,anger,True,True,False,True
+দেশৰ স্বাধীনতা দিৱসত ভাষন দিবলৈ প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে citizens ৰ মতামত বিচাৰে,anger,anger,True,anger,joy,False,True,True,False
+security আপডেইটসমূহ বাছক,fear,fear,True,fear,fear,True,False,True,True
+যিহোৱাই কিয় displeased হৈছিল,anger,anger,True,anger,anger,True,False,True,True
+কি হল news কোৱাঁ,surprise,surprise,True,surprise,surprise,True,False,True,True
+প্ৰণালী monitoring ব্যৱস্থা,surprise,surprise,True,surprise,sadness,False,True,True,False
+চাহিদা আৰু যোগানৰ মাজত এই difference হ্ৰাস কৰাৰ বাবে ইমানদিনে আমদানিৰ ওপৰত জোৰ দি অহা হৈছে,joy,sadness,False,joy,joy,True,True,False,True

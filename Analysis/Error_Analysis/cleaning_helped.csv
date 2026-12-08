@@ -1,0 +1,40 @@
+text_original,text_cleaned,actual_emotion,predicted_original,predicted_cleaned,original_correct,cleaned_correct,category
+যত এহাল বৈবাহীক দম্পতী নাবল আৰু তেওঁৰ পত্নী Abigail জড়িত আছিল,যত এহাল বৈবাহীক দম্পতী নাবল আৰু তেওঁৰ পত্নী Abigail জড়িত আছিল,joy,anger,joy,False,True,Cleaning Helped
+ইয়াৰ পিছত image option click কৰাৰ পিছত canvas option ওলাব,ইয়াৰ পিছত image option click কৰাৰ পিছত canvas option ওলাব,sadness,anger,sadness,False,True,Cleaning Helped
+সেয়া সঁচাই possibleনে,সেয়া সঁচাই possibleনে,anger,neutral,anger,False,True,Cleaning Helped
+দাদাই ৰহস্যমূলক stories লিখিছিল বিস্ময় আলোচনী,দাদাই ৰহস্যমূলক stories লিখিছিল বিস্ময় আলোচনী,anger,neutral,anger,False,True,Cleaning Helped
+কিন্তু তাৰ চৰিত্ৰৰ radical পৰিৱৰ্তন ঘটে,কিন্তু তাৰ চৰিত্ৰৰ radical পৰিৱৰ্তন ঘটে,sadness,anger,sadness,False,True,Cleaning Helped
+অৱশ্যে কোনোদিনে তাইক বেয়া ব্যৱহাৰো কৰি পোৱা নাই,অৱশ্যে কোনোদিনে তাইক বেয়া ব্যৱহাৰো কৰি পোৱা নাই,anger,sadness,anger,False,True,Cleaning Helped
+অভিধানৰ source ৰ বাবে প্ৰদৰ্শিত নাম,অভিধানৰ source ৰ বাবে প্ৰদৰ্শিত নাম,anger,sadness,anger,False,True,Cleaning Helped
+খ্ৰীষ্টৰ শান্তি তোমালোকৰ হৃদয়ত control কৰক,খ্ৰীষ্টৰ শান্তি তোমালোকৰ হৃদয়ত control কৰক,joy,sadness,joy,False,True,Cleaning Helped
+কিয় কালিলৈকে মিঠাইৰ দোকানত card বিলোৱা দেখিছিলো,কিয় কালিলৈকে মিঠাইৰ দোকানত card বিলোৱা দেখিছিলো,anger,joy,anger,False,True,Cleaning Helped
+পুনৰায় বিতৰণ কৰা sectorৰ গণনা,পুনৰায় বিতৰণ কৰা sectorৰ গণনা,anger,sadness,anger,False,True,Cleaning Helped
+আনকি oppositionসকলেও স্বীকাৰ কৰিলে যে ঈশ্বৰৰ বাক্যৰ শিপা গোটেই ৰোমান সম্ৰাজ্যত ব্যপি গল,আনকি oppositionসকলেও স্বীকাৰ কৰিলে যে ঈশ্বৰৰ বাক্যৰ শিপা গোটেই ৰোমান সম্ৰাজ্যত ব্যপি গল,anger,joy,anger,False,True,Cleaning Helped
+ইয়াৰ লগত জড়িত থাকে massive amount of responsibility,ইয়াৰ লগত জড়িত থাকে massive amount of responsibility,joy,anger,joy,False,True,Cleaning Helped
+কিন্তু প্ৰকৃততে তেওঁলোকে কেনেধৰণৰ suggestion প্ৰদান কৰে,কিন্তু প্ৰকৃততে তেওঁলোকে কেনেধৰণৰ suggestion প্ৰদান কৰে,joy,sadness,joy,False,True,Cleaning Helped
+Plasma ৰ কাৰণে scripting ভাষাৰ expansion,Plasma ৰ কাৰণে scripting ভাষাৰ expansion,anger,neutral,anger,False,True,Cleaning Helped
+তেৱোঁ ফূৰ্তিবাজ মানুহ fun,তেৱোঁ ফূৰ্তিবাজ মানুহ fun,anger,neutral,anger,False,True,Cleaning Helped
+ই ICC International Cricket Council ৰো সদস্য,ই ICC International Cricket Council ৰো সদস্য,anger,joy,anger,False,True,Cleaning Helped
+যিহোৱাই কৰা বেছিভাগ মহান worksই আজ্ঞাকাৰী মানৱজাতিক মচীহ ৰাজ্য শাসনৰ দ্বাৰা আশীৰ্ব্বাদ কৰা তেওঁৰ অনন্ত কালৰ যি অভিপ্ৰায়ৰ সৈতে জড়িত আছে,যিহোৱাই কৰা বেছিভাগ মহান worksই আজ্ঞাকাৰী মানৱজাতিক মচীহ ৰাজ্য শাসনৰ দ্বাৰা আশীৰ্ব্বাদ কৰা তেওঁৰ অনন্ত কালৰ যি অভিপ্ৰায়ৰ সৈতে জড়িত আছে,joy,sadness,joy,False,True,Cleaning Helped
+LaTeX ৰ কাৰণে আলোকপাত কৰা,LaTeX ৰ কাৰণে আলোকপাত কৰা,anger,sadness,anger,False,True,Cleaning Helped
+ধুবুৰীতো পালন কৰা হয় Gandhi Jayanti,ধুবুৰীতো পালন কৰা হয় Gandhi Jayanti,anger,sadness,anger,False,True,Cleaning Helped
+ৰ কাৰণে pair অনুৰোধ,ৰ কাৰণে pair অনুৰোধ,anger,sadness,anger,False,True,Cleaning Helped
+কিন্তু একো do নোৱাৰিলোঁ তাৰ কাৰণে,কিন্তু একো do নোৱাৰিলোঁ তাৰ কাৰণে,anger,joy,anger,False,True,Cleaning Helped
+Self operated VPN system automation ase bro,Self operated VPN system automation ase bro,anger,neutral,anger,False,True,Cleaning Helped
+তামিলনাডুত আজি ১২ টা ডাকঘৰ passport সেৱা কেন্দ্ৰ মুকলি কৰিও মই অত্যন্ত সুখ অনুভৱ কৰিছো,তামিলনাডুত আজি ১২ টা ডাকঘৰ passport সেৱা কেন্দ্ৰ মুকলি কৰিও মই অত্যন্ত সুখ অনুভৱ কৰিছো,joy,anger,joy,False,True,Cleaning Helped
+অন্য কোনো software ৰ ইয়াৰ প্ৰয়োজন নহয়,অন্য কোনো software ৰ ইয়াৰ প্ৰয়োজন নহয়,anger,sadness,anger,False,True,Cleaning Helped
+যিহোৱাৰ উচ্চ স্থান আৰু আচৰিত কাৰ্য্যবোৰৰ প্ৰতি কৃতজ্ঞতা দেখুৱাই কৰা বহুতো prayer বাইবেলত লিপিবদ্ধ কৰা হৈছে,যিহোৱাৰ উচ্চ স্থান আৰু আচৰিত কাৰ্য্যবোৰৰ প্ৰতি কৃতজ্ঞতা দেখুৱাই কৰা বহুতো prayer বাইবেলত লিপিবদ্ধ কৰা হৈছে,joy,sadness,joy,False,True,Cleaning Helped
+মই everyday তোক অকলে এৰি থৈ দূৰলৈ যাওঁ,মই everyday তোক অকলে এৰি থৈ দূৰলৈ যাওঁ,anger,neutral,anger,False,True,Cleaning Helped
+তেখেতে যেনেদৰে ইচ্ছা কৰে তেনেদৰে use কৰিব পাৰিব,তেখেতে যেনেদৰে ইচ্ছা কৰে তেনেদৰে use কৰিব পাৰিব,anger,joy,anger,False,True,Cleaning Helped
+তইহে মোক একো নকৱ,তইহে মোক একো নকৱ,anger,sadness,anger,False,True,Cleaning Helped
+শক্তি ব্যৱস্থাপনা monitoring,শক্তি ব্যৱস্থাপনা monitoring,anger,surprise,anger,False,True,Cleaning Helped
+যোচেফে Passover পালন কৰিবলৈ তেওঁৰ পৰিয়ালটোক যিৰূচালেমলৈ লৈ গৈছিল,যোচেফে Passover পালন কৰিবলৈ তেওঁৰ পৰিয়ালটোক যিৰূচালেমলৈ লৈ গৈছিল,joy,sadness,joy,False,True,Cleaning Helped
+মই সৰুকৈ কলেও hear কৰিম নহয়,মই সৰুকৈ কলেও hear কৰিম নহয়,anger,sadness,anger,False,True,Cleaning Helped
+মোৰ ক্ষেত্ৰতো exception হোৱা নাছিল,মোৰ ক্ষেত্ৰতো exception হোৱা নাছিল,anger,joy,anger,False,True,Cleaning Helped
+সম্মিলনত সমগ্ৰ ৰাজ্যৰ পৰা তিন শতাধিক প্ৰতিনিধিয়ে participate কৰে,সম্মিলনত সমগ্ৰ ৰাজ্যৰ পৰা তিন শতাধিক প্ৰতিনিধিয়ে participate কৰে,anger,joy,anger,False,True,Cleaning Helped
+ঘটনাটোৱে shocked গল সমগ্ৰ দেশ,ঘটনাটোৱে shocked গল সমগ্ৰ দেশ,anger,trust,anger,False,True,Cleaning Helped
+আমি সেই warning অনুসাৰে কাৰ্য্য কৰিছোঁনে,আমি সেই warning অনুসাৰে কাৰ্য্য কৰিছোঁনে,joy,trust,joy,False,True,Cleaning Helped
+এগৰাকী partner হওক,এগৰাকী partner হওক,anger,neutral,anger,False,True,Cleaning Helped
+Plasmaৰ কাৰণে scripting languageৰ extension,Plasmaৰ কাৰণে scripting languageৰ extension,anger,neutral,anger,False,True,Cleaning Helped
+লেখক BJPৰ ৰাজ্যিক মুখপাত্র,লেখক BJPৰ ৰাজ্যিক মুখপাত্র,anger,trust,anger,False,True,Cleaning Helped
+চাহিদা আৰু যোগানৰ মাজত এই difference হ্ৰাস কৰাৰ বাবে ইমানদিনে আমদানিৰ ওপৰত জোৰ দি অহা হৈছে,চাহিদা আৰু যোগানৰ মাজত এই difference হ্ৰাস কৰাৰ বাবে ইমানদিনে আমদানিৰ ওপৰত জোৰ দি অহা হৈছে,joy,sadness,joy,False,True,Cleaning Helped

@@ -1,5 +1,6 @@
 # Python & virtual environments
 .venv/
+**/.venv/
 venv/
 env/
 __pycache__/
@@ -16,23 +17,8 @@ _archive_duplicates/
 Analysis.zip
 .github/modernize/
 
-# Datasets and generated analysis outputs
-*.csv
-
-# Trained model artifacts
-saved_models/
-*.pkl
-*.keras
-*.h5
-*.joblib
-*.npy
-*.npz
-*.pt
-*.pth
-
 # OS & editor files
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
