@@ -1,0 +1,246 @@
+{
+  "_note": "Add file paths under 'artifacts' once you re-run notebooks with save commands. Leave empty lists to disable live inference for that model.",
+
+  "label_classes": ["anger", "anticipation", "disgust", "fear", "joy", "neutral", "sadness", "surprise", "trust"],
+
+  "models": {
+
+    "Multinomial Naive Bayes (Original)": {
+      "type": "sklearn",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/mnb_original.pkl",
+        "tfidf": "saved_models/tfidf_original.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Multinomial Naive Bayes on original Assamese-English sentences via TF-IDF"
+    },
+
+    "Logistic Regression (Original)": {
+      "type": "sklearn",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/lr_original.pkl",
+        "tfidf": "saved_models/tfidf_original.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Logistic Regression on original text with TF-IDF"
+    },
+
+    "Random Forest (Original)": {
+      "type": "sklearn",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/rf_original.pkl",
+        "tfidf": "saved_models/tfidf_original.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Random Forest on original text with TF-IDF"
+    },
+
+    "SVM / LinearSVC (Original)": {
+      "type": "sklearn_svm",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/svm_original.pkl",
+        "tfidf": "saved_models/tfidf_svm_original.pkl"
+      },
+      "tfidf_params": {"max_features": 30000, "ngram_range": [1, 2], "sublinear_tf": true, "analyzer": "word"},
+      "has_proba": false,
+      "pos_support": false,
+      "description": "LinearSVC on original sentences — decision scores, not probabilities"
+    },
+
+    "RNN (Original)": {
+      "type": "keras",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/rnn_original.keras",
+        "tokenizer": "saved_models/tokenizer_rnn_original.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "SimpleRNN trained on deduplicated original dataset"
+    },
+
+    "LSTM (Original)": {
+      "type": "keras",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/lstm_original.keras",
+        "tokenizer": "saved_models/tokenizer_lstm_original.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "LSTM trained on deduplicated original dataset"
+    },
+
+    "BiLSTM (Original)": {
+      "type": "keras",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/bilstm_original.keras",
+        "tokenizer": "saved_models/tokenizer_lstm_original.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Bidirectional LSTM trained on deduplicated original dataset"
+    },
+
+    "Logistic Regression (Cleaned)": {
+      "type": "sklearn",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/lr_cleaned.pkl",
+        "tfidf": "saved_models/tfidf_cleaned.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Logistic Regression on corrected/cleaned Assamese text"
+    },
+
+    "Multinomial Naive Bayes (Cleaned)": {
+      "type": "sklearn",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/mnb_cleaned.pkl",
+        "tfidf": "saved_models/tfidf_cleaned.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Multinomial Naive Bayes on cleaned dataset"
+    },
+
+    "Random Forest (Cleaned)": {
+      "type": "sklearn",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/rf_cleaned.pkl",
+        "tfidf": "saved_models/tfidf_cleaned.pkl"
+      },
+      "tfidf_params": {"max_features": 20000, "ngram_range": [1, 2], "sublinear_tf": true},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Random Forest on cleaned dataset"
+    },
+
+    "SVM / LinearSVC (Cleaned)": {
+      "type": "sklearn_svm",
+      "dataset": "cleaned",
+      "text_column": "cleaned_sentence",
+      "artifacts": {
+        "model": "saved_models/svm_cleaned.pkl",
+        "tfidf": "saved_models/tfidf_svm_cleaned.pkl"
+      },
+      "tfidf_params": {"max_features": 30000, "ngram_range": [1, 2], "sublinear_tf": true, "analyzer": "word"},
+      "has_proba": false,
+      "pos_support": false,
+      "description": "LinearSVC on cleaned dataset"
+    },
+
+    "RNN (Cleaned)": {
+      "type": "keras",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/rnn_cleaned.keras",
+        "tokenizer": "saved_models/tokenizer_rnn_cleaned.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "SimpleRNN trained on deduplicated cleaned dataset"
+    },
+
+    "LSTM (Cleaned)": {
+      "type": "keras",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/lstm_cleaned.keras",
+        "tokenizer": "saved_models/tokenizer_lstm_cleaned.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "LSTM trained on deduplicated cleaned dataset"
+    },
+
+    "BiLSTM (Cleaned)": {
+      "type": "keras",
+      "dataset": "cleaned",
+      "text_column": "corrected_sentences",
+      "artifacts": {
+        "model": "saved_models/bilstm_cleaned.keras",
+        "tokenizer": "saved_models/tokenizer_lstm_cleaned.json"
+      },
+      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "Bidirectional LSTM trained on deduplicated cleaned dataset"
+    },
+
+    "POS Experiment — TF-IDF Only": {
+      "type": "sklearn_pos",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/pos_exp/lr_tfidf_only.pkl",
+        "tfidf": "saved_models/pos_exp/tfidf_pos_exp.pkl"
+      },
+      "tfidf_params": {"token_pattern": "(?u)\\b\\w+\\b", "ngram_range": [1, 2], "max_features": 10000},
+      "has_proba": true,
+      "pos_support": false,
+      "description": "POS Experiment — Logistic Regression with TF-IDF only (Accuracy=0.6616, Macro F1=0.7455)"
+    },
+
+    "POS Experiment — TF-IDF + POS": {
+      "type": "sklearn_pos",
+      "dataset": "original",
+      "text_column": "sentence",
+      "artifacts": {
+        "model": "saved_models/pos_exp/lr_tfidf_pos.pkl",
+        "tfidf": "saved_models/pos_exp/tfidf_pos_exp.pkl",
+        "dict_vectorizer": "saved_models/pos_exp/pos_dict_vectorizer.pkl"
+      },
+      "tfidf_params": {"token_pattern": "(?u)\\b\\w+\\b", "ngram_range": [1, 2], "max_features": 10000},
+      "pos_params": {
+        "tokenizer": "TweetTokenizer",
+        "tagger": "nltk.pos_tag",
+        "feature_prefix": "POS_",
+        "normalize": true,
+        "combination": "hstack([tfidf, pos])"
+      },
+      "has_proba": true,
+      "pos_support": true,
+      "description": "POS Experiment — Logistic Regression with TF-IDF + POS features (Accuracy=0.6572, Macro F1=0.7475)"
+    }
+  }
+}

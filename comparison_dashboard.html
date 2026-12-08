@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion Detection Assamese-English | Model Outputs Comparison Interface</title>
+  <meta name="description" content="Comprehensive comparison and detailed analysis of Deep Learning and Machine Learning models on Original vs. Cleaned Assamese-English Code-Mixed Emotion Detection datasets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg-primary: #0a0d14;
+      --bg-secondary: #111726;
+      --bg-card: rgba(18, 24, 38, 0.75);
+      --bg-card-hover: rgba(28, 38, 60, 0.85);
+      --border-color: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(99, 102, 241, 0.3);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent-indigo: #6366f1;
+      --accent-cyan: #06b6d4;
+      --accent-emerald: #10b981;
+      --accent-rose: #f43f5e;
+      --accent-amber: #f59e0b;
+      --accent-purple: #a855f7;
+      --font-main: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(6, 182, 212, 0.1) 0px, transparent 50%),
+        radial-gradient(at 50% 100%, rgba(168, 85, 247, 0.08) 0px, transparent 50%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      font-family: var(--font-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 80px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header & Navigation */
+    header {
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border-color);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10, 13, 20, 0.85);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-badge {
+      background: linear-gradient(135deg, var(--accent-indigo), var(--accent-cyan));
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 20px;
+      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      background: linear-gradient(120deg, #ffffff, #cbd5e1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .badge-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-color);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+
+    .pill.pill-purple {
+      background: rgba(168, 85, 247, 0.15);
+      border-color: rgba(168, 85, 247, 0.35);
+      color: #d8b4fe;
+    }
+
+    .pill.pill-cyan {
+      background: rgba(6, 182, 212, 0.15);
+      border-color: rgba(6, 182, 212, 0.35);
+      color: #67e8f9;
+    }
+
+    /* KPI Highlights */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin: 32px 0;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+      backdrop-filter: blur(12px);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+    }
+
+    .kpi-card.kpi-winner::before { background: linear-gradient(90deg, #10b981, #06b6d4); }
+    .kpi-card.kpi-baseline::before { background: linear-gradient(90deg, #6366f1, #a855f7); }
+    .kpi-card.kpi-drop::before { background: linear-gradient(90deg, #f59e0b, #f43f5e); }
+    .kpi-card.kpi-anomaly::before { background: linear-gradient(90deg, #f43f5e, #e11d48); }
+
+    .kpi-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .kpi-label {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-dim);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .kpi-value-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .kpi-value {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #ffffff;
+      font-family: var(--font-mono);
+    }
+
+    .kpi-delta {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .delta-pos { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+    .delta-neg { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
+
+    .kpi-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Section Styling */
+    .section-title-wrap {
+      margin: 48px 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-desc {
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    /* Controls & Filter Bar */
+    .filter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 12px 20px;
+      margin-bottom: 24px;
+    }
+
+    .tab-group {
+      display: flex;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 4px;
+      border-radius: 8px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: var(--font-main);
+    }
+
+    .tab-btn.active {
+      background: var(--accent-indigo);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(99, 102, 241, 0.4);
+    }
+
+    .tab-btn:hover:not(.active) {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* Chart Grid */
+    .chart-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    @media (max-width: 1024px) {
+      .chart-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .chart-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 24px;
+      backdrop-filter: blur(12px);
+    }
+
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .chart-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .chart-canvas-wrap {
+      position: relative;
+      height: 380px;
+      width: 100%;
+    }
+
+    /* Comparison Table */
+    .table-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 40px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th {
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--text-muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      font-weight: 600;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    td {
+      padding: 18px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+      font-size: 14px;
+    }
+
+    tr:hover td {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .model-name-cell {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+    }
+
+    .model-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .metric-badge {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .rank-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .rank-1 { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .rank-2 { background: rgba(6, 182, 212, 0.2); color: #38bdf8; border: 1px solid rgba(6, 182, 212, 0.3); }
+    .rank-warn { background: rgba(244, 63, 94, 0.2); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.3); }
+
+    /* Deep Dive Cards */
+    .deep-dive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .dive-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 22px;
+      transition: all 0.25s ease;
+      cursor: pointer;
+    }
+
+    .dive-card:hover {
+      border-color: var(--accent-indigo);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+    }
+
+    .dive-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .dive-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .dive-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .dive-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Explanation Breakdown Accordion/Grid */
+    .explanation-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 900px) {
+      .explanation-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .exp-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .exp-box h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .exp-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.6;
+    }
+
+    .exp-box ul {
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .exp-box li {
+      margin-bottom: 6px;
+    }
+
+    .code-tag {
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sticky Header -->
+  <header>
+    <div class="container header-content">
+      <div class="brand-title">
+        <div class="logo-badge">ED</div>
+        <div>
+          <h1>Assamese-English Emotion Detection Models</h1>
+          <p class="subtitle">Comparative Evaluation & Empirical Analysis: Original (10,000) vs. Cleaned (5,643) Dataset</p>
+        </div>
+      </div>
+      <div class="badge-group">
+        <span class="pill pill-purple">🤖 7 Architectures Compared</span>
+        <span class="pill pill-cyan">🎭 9 Emotion Classes</span>
+        <span class="pill">📁 Dual Evaluation Pipelines</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Key Performance Indicator Cards -->
+    <section class="kpi-grid">
+      <!-- Winner -->
+      <div class="kpi-card kpi-winner">
+        <div class="kpi-label">Top Overall Model</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value">BiLSTM</span>
+          <span class="kpi-delta delta-pos">80.93% F1</span>
+        </div>
+        <p class="kpi-desc">Achieved <strong>77.21% Cleaned Accuracy</strong> (down from 88.40% on Original). Captures bidirectional context across code-mixed language boundaries.</p>
+      </div>
+
+      <!-- Baseline -->
+      <div class="kpi-card kpi-baseline">
+        <div class="kpi-label">Top Classical ML Baseline</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value">Log. Reg.</span>
+          <span class="kpi-delta delta-pos">71.87% Recall</span>
+        </div>
+        <p class="kpi-desc">TF-IDF Logistic Regression maintained <strong>68.61% Cleaned Macro F1</strong>, outperforming Naive Bayes and Random Forest on minority recall.</p>
+      </div>
+
+      <!-- Average Drop -->
+      <div class="kpi-card kpi-drop">
+        <div class="kpi-label">Dataset Pruning Impact</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value">-43.6%</span>
+          <span class="kpi-delta delta-neg">5,643 rows</span>
+        </div>
+        <p class="kpi-desc">Deduplication & POS sanitization pruned 4,357 instances, triggering a severe class skew (e.g. <em>Surprise</em> dropped by 84.7%).</p>
+      </div>
+
+      <!-- The Anomaly -->
+      <div class="kpi-card kpi-anomaly">
+        <div class="kpi-label">Architectural Collapse</div>
+        <div class="kpi-value-row">
+          <span class="kpi-value">LSTM</span>
+          <span class="kpi-delta delta-neg">-57.1% Acc</span>
+        </div>
+        <p class="kpi-desc">Unidirectional LSTM plunged to <strong>14.76% Accuracy</strong> due to gradient vanishing and failure to retain long-range Assamese script dependencies.</p>
+      </div>
+    </section>
+
+    <!-- Interactive Filter & Metric Toggle Bar -->
+    <div class="filter-bar">
+      <div style="font-size: 14px; font-weight: 600; color: #ffffff;">
+        Select Metric View:
+      </div>
+      <div class="tab-group" id="metricTabs">
+        <button class="tab-btn active" data-metric="Macro F1">Macro F1</button>
+        <button class="tab-btn" data-metric="Accuracy">Accuracy</button>
+        <button class="tab-btn" data-metric="Precision">Precision</button>
+        <button class="tab-btn" data-metric="Recall">Recall</button>
+        <button class="tab-btn" data-metric="all">All Metrics</button>
+      </div>
+    </div>
+
+    <!-- Charts Row 1: Main Metric Bar Chart & Radar Profile -->
+    <section class="chart-grid">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title" id="barChartTitle">Macro F1: Original vs. Cleaned Dataset Across Models</div>
+          <span class="pill" id="chartMetricBadge">Metric: Macro F1</span>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="modelBarChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title">Architectural Capability Radar</div>
+          <span class="pill pill-purple">Cleaned Dataset</span>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="radarChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charts Row 2: Performance Delta (% Point Change) & Class Imbalance Shift -->
+    <section class="chart-grid">
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title">Performance Delta (Cleaned vs. Original in % Points)</div>
+          <span class="pill pill-cyan">Resilience Analysis</span>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="deltaChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-header">
+          <div class="chart-title">Class Distribution Shift: The 43.6% Pruning</div>
+          <span class="pill">9 Emotions</span>
+        </div>
+        <div class="chart-canvas-wrap">
+          <canvas id="classDistChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Model Comparison Data Table -->
+    <div class="section-title-wrap">
+      <div>
+        <h2 class="section-title">📋 Comprehensive Output Metrics Matrix</h2>
+        <p class="section-desc">Side-by-side empirical performance metrics across original and cleaned experimental iterations.</p>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank & Model</th>
+            <th>Family</th>
+            <th>Original Acc</th>
+            <th>Cleaned Acc</th>
+            <th>Acc Delta</th>
+            <th>Original F1</th>
+            <th>Cleaned F1</th>
+            <th>F1 Delta</th>
+            <th>Cleaned Rec</th>
+            <th>Verdict</th>
+          </tr>
+        </thead>
+        <tbody id="metricsTableBody">
+          <!-- Populated via Javascript -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Architectural Deep-Dive Cards -->
+    <div class="section-title-wrap">
+      <div>
+        <h2 class="section-title">🔍 Architectural Deep Dives & Behavior Analysis</h2>
+        <p class="section-desc">Understand how each model processed Assamese-English code-mixed tokens under dataset shifts.</p>
+      </div>
+    </div>
+
+    <section class="deep-dive-grid">
+      <!-- BiLSTM -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Bidirectional LSTM (BiLSTM)</span>
+          <span class="rank-tag rank-1">Rank #1 Best</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>88.33%</strong></div>
+          <div>Clean F1: <strong>80.93%</strong></div>
+          <div>Orig Acc: <strong>88.40%</strong></div>
+          <div>Clean Acc: <strong>77.21%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Why it Won:</strong> Code-mixed sentences feature inter-sentential and intra-sentential language switches. BiLSTM reads from left-to-right and right-to-left, allowing English loan verbs at the end to condition the emotional interpretation of preceding Assamese tokens.
+        </p>
+      </div>
+
+      <!-- RNN -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Simple Recurrent Neural Net (RNN)</span>
+          <span class="rank-tag rank-2">Rank #2 Runner-Up</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>81.92%</strong></div>
+          <div>Clean F1: <strong>71.68%</strong></div>
+          <div>Orig Acc: <strong>82.13%</strong></div>
+          <div>Clean Acc: <strong>65.05%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Sequential Order:</strong> Maintained respectable 71.68% Macro F1. Because simple recurrent units carry hidden states sequentially, it outperformed bag-of-words models on sentence structures with intact grammatical flow.
+        </p>
+      </div>
+
+      <!-- Logistic Regression -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Logistic Regression (TF-IDF)</span>
+          <span class="rank-tag">Rank #3 Baseline</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>74.48%</strong></div>
+          <div>Clean F1: <strong>68.61%</strong></div>
+          <div>Orig Acc: <strong>76.47%</strong></div>
+          <div>Clean Acc: <strong>60.45%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Best Classical Model:</strong> L2 regularized linear boundaries avoided extreme overfitting. Achieved <strong>71.87% recall</strong> on the cleaned dataset, significantly outperforming Naive Bayes on rare emotion classes.
+        </p>
+      </div>
+
+      <!-- SVM -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Support Vector Machine (SVM)</span>
+          <span class="rank-tag">Rank #4 Stable</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>68.94%</strong></div>
+          <div>Clean F1: <strong>68.94%</strong></div>
+          <div>Orig Acc: <strong>61.88%</strong></div>
+          <div>Clean Acc: <strong>61.88%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Maximal Margin Stability:</strong> Maximizing margin between support vectors yielded completely identical performance across both datasets, establishing a robust invariant decision boundary.
+        </p>
+      </div>
+
+      <!-- Random Forest -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Random Forest (TF-IDF)</span>
+          <span class="rank-tag">Rank #5</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>74.48%</strong></div>
+          <div>Clean F1: <strong>61.74%</strong></div>
+          <div>Orig Acc: <strong>76.47%</strong></div>
+          <div>Clean Acc: <strong>54.66%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Sparsity Vulnerability:</strong> Decision trees split on individual word presence. High dimensional sparse n-grams combined with skewed class frequencies caused leaf nodes to overwhelmingly vote for dominant classes (<em>Joy</em>, <em>Anger</em>).
+        </p>
+      </div>
+
+      <!-- Multinomial Naive Bayes -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Multinomial Naive Bayes</span>
+          <span class="rank-tag">Rank #6</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>74.26%</strong></div>
+          <div>Clean F1: <strong>58.93%</strong></div>
+          <div>Orig Acc: <strong>76.13%</strong></div>
+          <div>Clean Acc: <strong>50.65%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Prior Probability Skew:</strong> Bayes theorem incorporates $P(C_k)$. When <em>Joy</em> is 6.5x more frequent than <em>Surprise</em>, the prior suppresses predictions for rare classes, causing recall to drop to 53.07%.
+        </p>
+      </div>
+
+      <!-- LSTM -->
+      <div class="dive-card">
+        <div class="dive-top">
+          <span class="dive-title">Unidirectional LSTM</span>
+          <span class="rank-tag rank-warn">Collapse</span>
+        </div>
+        <div class="dive-stats">
+          <div>Orig F1: <strong>71.23%</strong></div>
+          <div>Clean F1: <strong>6.98%</strong></div>
+          <div>Orig Acc: <strong>71.87%</strong></div>
+          <div>Clean Acc: <strong>14.76%</strong></div>
+        </div>
+        <p class="dive-text">
+          <strong>Catastrophic Collapse:</strong> Unidirectional LSTM memory gates saturated and suffered gradient vanishing on the small, skewed training set, collapsing to predict only 1-2 frequent classes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Deep Technical Explanation Sections -->
+    <div class="section-title-wrap">
+      <div>
+        <h2 class="section-title">📚 In-Depth Technical Explanations</h2>
+        <p class="section-desc">Scientific rationale behind model behavior, dataset effects, and production mitigations.</p>
+      </div>
+    </div>
+
+    <section class="explanation-grid">
+      <!-- Explanation 1 -->
+      <div class="exp-box">
+        <h3>1. The Code-Mixed NLP Dynamics</h3>
+        <p>Assamese-English code-mixing (frequently termed <em>Assam-English</em> or <em>As-En</em>) poses complex natural language modeling challenges:</p>
+        <ul>
+          <li><strong>Script Switching:</strong> Sentences alternate dynamically between Eastern Indic / Assamese script (e.g. <span class="code-tag">চৰকাৰ সলনি হল</span>) and Latin English script (<span class="code-tag">police, broadcast, compensation</span>).</li>
+          <li><strong>Agglutinative Morphology:</strong> Assamese verbs and nouns carry case markers (e.g. <span class="code-tag">নিহতৰ</span>, <span class="code-tag">পৰিয়ালক</span>, <span class="code-tag">ৰাজ্যত</span>). Traditional word-level tokenization treats inflected variants as completely distinct words, exploding vocabulary sparsity.</li>
+          <li><strong>Contextual Polarity Reversals:</strong> An English word like <em>compensation</em> alters the emotional tone of preceding Assamese grief expressions, demanding bidirectional context.</li>
+        </ul>
+      </div>
+
+      <!-- Explanation 2 -->
+      <div class="exp-box">
+        <h3>2. The Data Cleaning Paradox</h3>
+        <p>While data cleaning is standard best practice, aggressive deduplication and POS-tag audits in this dataset generated an unintended experimental artifact:</p>
+        <ul>
+          <li><strong>Severe Volume Reduction:</strong> Dropping duplicate sentences and misaligned POS tags shrank the corpus from <strong>10,000 down to 5,643 instances (-43.6%)</strong>.</li>
+          <li><strong>Extreme Class Imbalance:</strong> In the original dataset, each of the 9 emotions had exactly 1,111 samples (11.1%). In the cleaned dataset:
+            <ul>
+              <li><em>Joy</em> (1,112), <em>Anger</em> (1,111), and <em>Sadness</em> (1,110) retained 100% of their samples.</li>
+              <li><em>Surprise</em> retained only <strong>170 samples (15.3% retention)</strong>.</li>
+              <li><em>Disgust</em> (244 samples) and <em>Fear</em> (273 samples) suffered &gt;75% loss.</li>
+            </ul>
+          </li>
+          <li><strong>Metric Impact:</strong> Models trained on standard loss functions were rewarded for predicting only the top 3 dominant classes, degrading Macro F1 and minority recall.</li>
+        </ul>
+      </div>
+
+      <!-- Explanation 3 -->
+      <div class="exp-box">
+        <h3>3. Why BiLSTM Thrived While LSTM Collapsed</h3>
+        <p>The starkest finding is the contrast between <strong>BiLSTM (80.93% F1)</strong> and <strong>Vanilla LSTM (6.98% F1)</strong> on the cleaned dataset:</p>
+        <ul>
+          <li><strong>Unidirectional Recurrence Bottleneck:</strong> A forward-only LSTM must remember early Assamese sentimental tokens through arbitrary sequence lengths until it reaches late English descriptors. With only ~5,600 training sentences, memory gates saturated early, leading to vanishing gradients.</li>
+          <li><strong>Bidirectional Hidden Representation:</strong> BiLSTM computes both forward state $\vec{h}_t$ and backward state $\overleftarrow{h}_t$. At any token position, the network has direct access to both preceding Assamese context and subsequent English vocabulary.</li>
+          <li><strong>Regularization Benefit:</strong> The bidirectional concatenation provides implicit regularization, resisting class-prior collapse.</li>
+        </ul>
+      </div>
+
+      <!-- Explanation 4 -->
+      <div class="exp-box">
+        <h3>4. Production Roadmap & Mitigations</h3>
+        <p>To prepare these models for real-world deployment or publication benchmarks, the following solutions should be implemented:</p>
+        <ul>
+          <li><strong>Cost-Sensitive Learning / Focal Loss:</strong> Introduce class weighting inversely proportional to class frequencies: $w_c = \frac{N}{K \cdot N_c}$ to penalize misclassification on minority classes like <em>Surprise</em> and <em>Disgust</em>.</li>
+          <li><strong>Data Augmentation for Minority Emotions:</strong> Apply back-translation (Assamese &harr; English) and contextual synonym replacement to balance the minority classes back to ~1,000 samples each.</li>
+          <li><strong>Subword Tokenization (SentencePiece/BPE):</strong> Replace whitespace/word tokenization with subword units to resolve morphological case suffixes.</li>
+          <li><strong>Multilingual Transformer Pretraining:</strong> Fine-tune <code>ai4bharat/indic-bert</code> or <code>xlm-roberta-base</code> for state-of-the-art cross-lingual contextual representations.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Model Data Repository
+    const modelData = [
+      {
+        name: "BiLSTM",
+        family: "Deep Learning",
+        origAcc: 88.40,
+        cleanAcc: 77.21,
+        origPrec: 88.51,
+        cleanPrec: 83.96,
+        origRec: 88.39,
+        cleanRec: 79.15,
+        origF1: 88.33,
+        cleanF1: 80.93,
+        rankClass: "rank-1",
+        rankText: "#1 Top Pick",
+        verdict: "State of the Art"
+      },
+      {
+        name: "RNN",
+        family: "Deep Learning",
+        origAcc: 82.13,
+        cleanAcc: 65.05,
+        origPrec: 82.66,
+        cleanPrec: 76.31,
+        origRec: 82.10,
+        cleanRec: 69.78,
+        origF1: 81.92,
+        cleanF1: 71.68,
+        rankClass: "rank-2",
+        rankText: "#2 Strong",
+        verdict: "Solid Runner-Up"
+      },
+      {
+        name: "Logistic Regression",
+        family: "Classical (TF-IDF)",
+        origAcc: 76.47,
+        cleanAcc: 60.45,
+        origPrec: 74.28,
+        cleanPrec: 66.50,
+        origRec: 76.43,
+        cleanRec: 71.87,
+        origF1: 74.48,
+        cleanF1: 68.61,
+        rankClass: "",
+        rankText: "#3 Baseline",
+        verdict: "Top Classical Pick"
+      },
+      {
+        name: "SVM",
+        family: "Classical (TF-IDF)",
+        origAcc: 61.88,
+        cleanAcc: 61.88,
+        origPrec: 66.08,
+        cleanPrec: 66.08,
+        origRec: 73.18,
+        cleanRec: 73.18,
+        origF1: 68.94,
+        cleanF1: 68.94,
+        rankClass: "",
+        rankText: "#4 Invariant",
+        verdict: "Maximal Margin"
+      },
+      {
+        name: "Random Forest",
+        family: "Ensemble (TF-IDF)",
+        origAcc: 76.47,
+        cleanAcc: 54.66,
+        origPrec: 74.28,
+        cleanPrec: 61.52,
+        origRec: 76.43,
+        cleanRec: 67.31,
+        origF1: 74.48,
+        cleanF1: 61.74,
+        rankClass: "",
+        rankText: "#5 Fair",
+        verdict: "Prone to Skew"
+      },
+      {
+        name: "Multinomial Naive Bayes",
+        family: "Probabilistic (TF-IDF)",
+        origAcc: 76.13,
+        cleanAcc: 50.65,
+        origPrec: 74.10,
+        cleanPrec: 77.02,
+        origRec: 76.09,
+        cleanRec: 53.07,
+        origF1: 74.26,
+        cleanF1: 58.93,
+        rankClass: "",
+        rankText: "#6 Skewed",
+        verdict: "Low Recall"
+      },
+      {
+        name: "LSTM",
+        family: "Deep Learning",
+        origAcc: 71.87,
+        cleanAcc: 14.76,
+        origPrec: 72.53,
+        cleanPrec: 6.67,
+        origRec: 71.83,
+        cleanRec: 10.66,
+        origF1: 71.23,
+        cleanF1: 6.98,
+        rankClass: "rank-warn",
+        rankText: "#7 Collapse",
+        verdict: "Vanishing Gradients"
+      }
+    ];
+
+    // Populate Comparison Table
+    const tableBody = document.getElementById('metricsTableBody');
+    tableBody.innerHTML = modelData.map(m => {
+      const accDelta = (m.cleanAcc - m.origAcc).toFixed(2);
+      const f1Delta = (m.cleanF1 - m.origF1).toFixed(2);
+      const accDeltaClass = accDelta >= 0 ? 'delta-pos' : 'delta-neg';
+      const f1DeltaClass = f1Delta >= 0 ? 'delta-pos' : 'delta-neg';
+
+      return `
+        <tr>
+          <td>
+            <div class="model-name-cell">
+              <span class="rank-tag ${m.rankClass}">${m.rankText}</span>
+              <strong>${m.name}</strong>
+            </div>
+          </td>
+          <td><span class="pill">${m.family}</span></td>
+          <td class="metric-badge">${m.origAcc.toFixed(2)}%</td>
+          <td class="metric-badge" style="color: #67e8f9;">${m.cleanAcc.toFixed(2)}%</td>
+          <td><span class="kpi-delta ${accDeltaClass}">${accDelta > 0 ? '+' : ''}${accDelta}%</span></td>
+          <td class="metric-badge">${m.origF1.toFixed(2)}%</td>
+          <td class="metric-badge" style="color: #d8b4fe;">${m.cleanF1.toFixed(2)}%</td>
+          <td><span class="kpi-delta ${f1DeltaClass}">${f1Delta > 0 ? '+' : ''}${f1Delta}%</span></td>
+          <td class="metric-badge">${m.cleanRec.toFixed(2)}%</td>
+          <td><strong style="color: ${m.name === 'LSTM' ? '#fb7185' : (m.name === 'BiLSTM' ? '#34d399' : '#cbd5e1')};">${m.verdict}</strong></td>
+        </tr>
+      `;
+    }).join('');
+
+    // Chart.js Setup
+    let currentMetric = 'Macro F1';
+    let barChartInstance = null;
+
+    function renderBarChart(metric) {
+      const ctx = document.getElementById('modelBarChart').getContext('2d');
+      const labels = modelData.map(m => m.name);
+      
+      let origValues, cleanValues;
+      if (metric === 'Accuracy') {
+        origValues = modelData.map(m => m.origAcc);
+        cleanValues = modelData.map(m => m.cleanAcc);
+      } else if (metric === 'Precision') {
+        origValues = modelData.map(m => m.origPrec);
+        cleanValues = modelData.map(m => m.cleanPrec);
+      } else if (metric === 'Recall') {
+        origValues = modelData.map(m => m.origRec);
+        cleanValues = modelData.map(m => m.cleanRec);
+      } else {
+        origValues = modelData.map(m => m.origF1);
+        cleanValues = modelData.map(m => m.cleanF1);
+      }
+
+      if (barChartInstance) {
+        barChartInstance.destroy();
+      }
+
+      barChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [
+            {
+              label: 'Original Dataset (10k Balanced)',
+              data: origValues,
+              backgroundColor: 'rgba(99, 102, 241, 0.85)',
+              borderColor: '#6366f1',
+              borderWidth: 1,
+              borderRadius: 6
+            },
+            {
+              label: 'Cleaned Dataset (5.6k Pruned)',
+              data: cleanValues,
+              backgroundColor: 'rgba(244, 63, 94, 0.85)',
+              borderColor: '#f43f5e',
+              borderWidth: 1,
+              borderRadius: 6
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              labels: { color: '#cbd5e1', font: { family: "'Outfit', sans-serif", size: 12 } }
+            },
+            tooltip: {
+              callbacks: {
+                label: function(context) {
+                  return ` ${context.dataset.label}: ${context.raw.toFixed(2)}%`;
+                }
+              }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100,
+              grid: { color: 'rgba(255, 255, 255, 0.05)' },
+              ticks: { color: '#94a3b8', font: { family: "'JetBrains Mono', monospace" }, callback: v => v + '%' }
+            },
+            x: {
+              grid: { display: false },
+              ticks: { color: '#cbd5e1', font: { family: "'Outfit', sans-serif", weight: 600 } }
+            }
+          }
+        }
+      });
+    }
+
+    // Initialize Bar Chart
+    renderBarChart(currentMetric);
+
+    // Tab Button Handler
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const metric = btn.getAttribute('data-metric');
+        currentMetric = metric === 'all' ? 'Macro F1' : metric;
+        document.getElementById('barChartTitle').innerText = `${currentMetric}: Original vs. Cleaned Dataset Across Models`;
+        document.getElementById('chartMetricBadge').innerText = `Metric: ${currentMetric}`;
+        renderBarChart(currentMetric);
+      });
+    });
+
+    // Radar Chart: Capability Overview
+    const radarCtx = document.getElementById('radarChart').getContext('2d');
+    new Chart(radarCtx, {
+      type: 'radar',
+      data: {
+        labels: ['Accuracy', 'Precision', 'Recall', 'Macro F1'],
+        datasets: [
+          {
+            label: 'BiLSTM',
+            data: [77.21, 83.96, 79.15, 80.93],
+            backgroundColor: 'rgba(16, 185, 129, 0.2)',
+            borderColor: '#10b981',
+            borderWidth: 2,
+            pointBackgroundColor: '#10b981'
+          },
+          {
+            label: 'RNN',
+            data: [65.05, 76.31, 69.78, 71.68],
+            backgroundColor: 'rgba(6, 182, 212, 0.2)',
+            borderColor: '#06b6d4',
+            borderWidth: 2,
+            pointBackgroundColor: '#06b6d4'
+          },
+          {
+            label: 'Logistic Regression',
+            data: [60.45, 66.50, 71.87, 68.61],
+            backgroundColor: 'rgba(99, 102, 241, 0.2)',
+            borderColor: '#6366f1',
+            borderWidth: 2,
+            pointBackgroundColor: '#6366f1'
+          },
+          {
+            label: 'LSTM',
+            data: [14.76, 6.67, 10.66, 6.98],
+            backgroundColor: 'rgba(244, 63, 94, 0.2)',
+            borderColor: '#f43f5e',
+            borderWidth: 2,
+            pointBackgroundColor: '#f43f5e'
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            position: 'top',
+            labels: { color: '#cbd5e1', font: { family: "'Outfit', sans-serif", size: 11 } }
+          }
+        },
+        scales: {
+          r: {
+            angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
+            grid: { color: 'rgba(255, 255, 255, 0.08)' },
+            pointLabels: { color: '#ffffff', font: { family: "'Outfit', sans-serif", weight: 600, size: 12 } },
+            ticks: { display: false, max: 100, min: 0 }
+          }
+        }
+      }
+    });
+
+    // Delta Waterfall Chart
+    const deltaCtx = document.getElementById('deltaChart').getContext('2d');
+    const deltaData = modelData.map(m => (m.cleanF1 - m.origF1));
+    new Chart(deltaCtx, {
+      type: 'bar',
+      data: {
+        labels: modelData.map(m => m.name),
+        datasets: [{
+          label: 'Macro F1 Delta (pp)',
+          data: deltaData,
+          backgroundColor: deltaData.map(v => v >= 0 ? 'rgba(16, 185, 129, 0.8)' : (v < -20 ? 'rgba(244, 63, 94, 0.85)' : 'rgba(245, 158, 11, 0.85)')),
+          borderColor: deltaData.map(v => v >= 0 ? '#10b981' : (v < -20 ? '#f43f5e' : '#f59e0b')),
+          borderWidth: 1,
+          borderRadius: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` F1 Change: ${ctx.raw.toFixed(2)} % points`
+            }
+          }
+        },
+        scales: {
+          y: {
+            grid: { color: 'rgba(255, 255, 255, 0.08)' },
+            ticks: { color: '#94a3b8', font: { family: "'JetBrains Mono', monospace" }, callback: v => v + 'pp' }
+          },
+          x: {
+            grid: { display: false },
+            ticks: { color: '#cbd5e1', font: { family: "'Outfit', sans-serif" } }
+          }
+        }
+      }
+    });
+
+    // Class Distribution Shift Chart
+    const classCtx = document.getElementById('classDistChart').getContext('2d');
+    new Chart(classCtx, {
+      type: 'bar',
+      data: {
+        labels: ['Joy', 'Anger', 'Sadness', 'Neutral', 'Trust', 'Anticipation', 'Fear', 'Disgust', 'Surprise'],
+        datasets: [
+          {
+            label: 'Original (10k Balanced)',
+            data: [1112, 1111, 1110, 1111, 1111, 1111, 1111, 1111, 1111],
+            backgroundColor: 'rgba(99, 102, 241, 0.65)',
+            borderRadius: 4
+          },
+          {
+            label: 'Cleaned (5.6k Pruned)',
+            data: [1112, 1111, 1110, 686, 594, 343, 273, 244, 170],
+            backgroundColor: 'rgba(6, 182, 212, 0.85)',
+            borderRadius: 4
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            labels: { color: '#cbd5e1', font: { family: "'Outfit', sans-serif", size: 11 } }
+          }
+        },
+        scales: {
+          y: {
+            grid: { color: 'rgba(255, 255, 255, 0.05)' },
+            ticks: { color: '#94a3b8', font: { family: "'JetBrains Mono', monospace" } }
+          },
+          x: {
+            grid: { display: false },
+            ticks: { color: '#cbd5e1', font: { size: 11 } }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

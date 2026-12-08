@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local archives and duplicate scratch folders
+_archive_duplicates/
+Analysis.zip
+.github/modernize/
+
+# Datasets and generated analysis outputs
+*.csv
+
+# Trained model artifacts
+saved_models/
+*.pkl
+*.keras
+*.h5
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
