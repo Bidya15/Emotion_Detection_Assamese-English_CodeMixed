@@ -1,12 +1,15 @@
-"""Inference pipelines matching the training setup for each model type."""
+"""
+utils/inference.py
+Exact reproduction of each training-time inference pipeline.
+"""
 
 from __future__ import annotations
 
-from typing import Any, Dict
+from typing import Any, Dict, Optional, Tuple
 
 import numpy as np
 
-# Must match sklearn LabelEncoder alphabetical class order used during training
+# Label order must match training-time LabelEncoder.fit_transform
 LABEL_CLASSES = [
     "anger", "anticipation", "disgust", "fear",
     "joy", "neutral", "sadness", "surprise", "trust",
@@ -14,17 +17,29 @@ LABEL_CLASSES = [
 
 
 def _validate_text(text: str) -> str:
-    cleaned = text.strip()
-    if not cleaned:
+    """Strip whitespace, handle empty input."""
+    text = text.strip()
+    if not text:
         raise ValueError("Input text is empty.")
-    return cleaned
+    return text
 
 
-def predict_sklearn(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
+# ── sklearn TF-IDF models ───────────────────────────────────────────────────
+
+def predict_sklearn(
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """
+    Inference for MNB, LR, RF.
+    Applies: tfidf.transform → model.predict / predict_proba
+    Returns: {"label": str, "probabilities": dict | None}
+    """
     text = _validate_text(text)
-    X = artifacts["tfidf"].transform([text])
+    tfidf = artifacts["tfidf"]
     model = artifacts["model"]
 
+    X = tfidf.transform([text])
     pred_idx = model.predict(X)[0]
     label = LABEL_CLASSES[pred_idx]
 
@@ -36,38 +51,57 @@ def predict_sklearn(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
     return {"label": label, "probabilities": proba_dict, "decision_scores": None}
 
 
-def predict_svm(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
-    """Run LinearSVC inference; decision_scores are margins, not probabilities."""
+# ── SVM / LinearSVC (no predict_proba) ─────────────────────────────────────
+
+def predict_svm(
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """
+    Inference for LinearSVC.
+    Returns decision_function scores — these are NOT probabilities.
+    """
     text = _validate_text(text)
-    X = artifacts["tfidf"].transform([text])
+    tfidf = artifacts["tfidf"]
     model = artifacts["model"]
 
+    X = tfidf.transform([text])
     pred_idx = model.predict(X)[0]
     label = LABEL_CLASSES[pred_idx]
 
-    decision = model.decision_function(X)[0]
+    decision = model.decision_function(X)[0]  # shape: (n_classes,)
     decision_dict = {cls: float(s) for cls, s in zip(LABEL_CLASSES, decision)}
 
     return {"label": label, "probabilities": None, "decision_scores": decision_dict}
 
 
-def predict_keras(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
-    from tensorflow.keras.preprocessing.sequence import pad_sequences
+# ── Keras sequence models (RNN, LSTM, BiLSTM) ───────────────────────────────
+
+def predict_keras(
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """
+    Inference for RNN / LSTM / BiLSTM.
+    Applies: tokenizer.texts_to_sequences → pad_sequences → model.predict → argmax
+    """
+    # pyrefly: ignore[missing-import]
+    from tensorflow.keras.preprocessing.sequence import pad_sequences  # noqa: PLC0415
 
     text = _validate_text(text)
     tokenizer = artifacts["tokenizer"]
     model = artifacts["model"]
     seq_params = artifacts["config"]["sequence_params"]
 
-    seq = tokenizer.texts_to_sequences([text])
-    padded = pad_sequences(
-        seq,
-        maxlen=seq_params["max_length"],
-        padding=seq_params.get("padding", "post"),
-        truncating=seq_params.get("truncating", "post"),
-    )
+    max_length = seq_params["max_length"]
+    padding = seq_params.get("padding", "post")
+    truncating = seq_params.get("truncating", "post")
 
-    probs = model.predict(padded, verbose=0)[0]
+    seq = tokenizer.texts_to_sequences([text])
+    padded = pad_sequences(seq, maxlen=max_length, padding=padding, truncating=truncating)
+
+    preds = model.predict(padded, verbose=0)  # shape: (1, 9)
+    probs = preds[0]
     pred_idx = int(np.argmax(probs))
     label = LABEL_CLASSES[pred_idx]
     proba_dict = {cls: float(p) for cls, p in zip(LABEL_CLASSES, probs)}
@@ -75,25 +109,43 @@ def predict_keras(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
     return {"label": label, "probabilities": proba_dict, "decision_scores": None}
 
 
-def _extract_pos_features(text: str) -> Dict[str, float]:
-    """Replicate Exp1.ipynb POS feature extraction (TweetTokenizer + nltk.pos_tag)."""
-    from nltk import pos_tag
-    from nltk.tokenize import TweetTokenizer
+# ── POS-feature experiment (TF-IDF only and TF-IDF + POS) ──────────────────
 
-    tokens = TweetTokenizer().tokenize(str(text))
-    tagged = pos_tag(tokens)
+def _extract_pos_features(text: str) -> Dict[str, float]:
+    """
+    Exact replica of Exp1.ipynb extract_pos_features().
+    Uses TweetTokenizer + nltk.pos_tag + normalized POS counts.
+    """
+    import nltk  # noqa: PLC0415
+    from nltk.tokenize import TweetTokenizer  # noqa: PLC0415
+    from nltk import pos_tag  # noqa: PLC0415
+
+    tokenizer = TweetTokenizer()
+    tokens = tokenizer.tokenize(str(text))
+    tagged = pos_tag(tokens)  # English averaged perceptron tagger
 
     features: Dict[str, float] = {}
     for _, tag in tagged:
         key = "POS_" + tag
-        features[key] = features.get(key, 0.0) + 1.0
+        features[key] = features.get(key, 0) + 1
 
     total = max(len(tagged), 1)
     return {k: v / total for k, v in features.items()}
 
 
-def _resolve_label_and_probs(model: Any, X: Any) -> Dict[str, Any]:
+def predict_pos_tfidf_only(
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """TF-IDF only arm of the POS experiment."""
+    text = _validate_text(text)
+    tfidf = artifacts["tfidf"]
+    model = artifacts["model"]
+
+    X = tfidf.transform([text])
     pred_idx = model.predict(X)[0]
+
+    # Model was trained with raw string labels — resolve via classes_
     if hasattr(model, "classes_"):
         label = model.classes_[pred_idx] if isinstance(pred_idx, (int, np.integer)) else pred_idx
     else:
@@ -103,37 +155,68 @@ def _resolve_label_and_probs(model: Any, X: Any) -> Dict[str, Any]:
     if hasattr(model, "predict_proba"):
         probs = model.predict_proba(X)[0]
         classes = model.classes_ if hasattr(model, "classes_") else LABEL_CLASSES
-        proba_dict = {str(cls): float(p) for cls, p in zip(classes, probs)}
+        proba_dict = {cls: float(p) for cls, p in zip(classes, probs)}
 
     return {"label": str(label), "probabilities": proba_dict, "decision_scores": None}
 
 
-def predict_pos_tfidf_only(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
+def predict_pos_tfidf_plus_pos(
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """
+    TF-IDF + POS arm of the POS experiment.
+    Exactly replicates Exp1.ipynb: hstack([tfidf, dict_vectorizer.transform(pos)])
+    """
+    from scipy.sparse import hstack  # noqa: PLC0415
+
     text = _validate_text(text)
-    X = artifacts["tfidf"].transform([text])
-    return _resolve_label_and_probs(artifacts["model"], X)
+    tfidf = artifacts["tfidf"]
+    dv = artifacts["dict_vectorizer"]
+    model = artifacts["model"]
 
+    X_tfidf = tfidf.transform([text])
+    pos_dict = _extract_pos_features(text)
+    X_pos = dv.transform([pos_dict])
 
-def predict_pos_tfidf_plus_pos(text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
-    from scipy.sparse import hstack
-
-    text = _validate_text(text)
-    X_tfidf = artifacts["tfidf"].transform([text])
-    X_pos = artifacts["dict_vectorizer"].transform([_extract_pos_features(text)])
     X_combined = hstack([X_tfidf, X_pos]).tocsr()
-    return _resolve_label_and_probs(artifacts["model"], X_combined)
+    pred_idx = model.predict(X_combined)[0]
+
+    if hasattr(model, "classes_"):
+        label = model.classes_[pred_idx] if isinstance(pred_idx, (int, np.integer)) else pred_idx
+    else:
+        label = pred_idx
+
+    proba_dict = None
+    if hasattr(model, "predict_proba"):
+        probs = model.predict_proba(X_combined)[0]
+        classes = model.classes_ if hasattr(model, "classes_") else LABEL_CLASSES
+        proba_dict = {cls: float(p) for cls, p in zip(classes, probs)}
+
+    return {"label": str(label), "probabilities": proba_dict, "decision_scores": None}
 
 
-def run_inference(model_name: str, text: str, artifacts: Dict[str, Any]) -> Dict[str, Any]:
+# ── Dispatch router ─────────────────────────────────────────────────────────
+
+def run_inference(
+    model_name: str,
+    text: str,
+    artifacts: Dict[str, Any],
+) -> Dict:
+    """Route to the correct inference function based on model type."""
     mtype = artifacts["type"]
+
     if mtype == "sklearn":
         return predict_sklearn(text, artifacts)
-    if mtype == "sklearn_svm":
+    elif mtype == "sklearn_svm":
         return predict_svm(text, artifacts)
-    if mtype == "keras":
+    elif mtype == "keras":
         return predict_keras(text, artifacts)
-    if mtype == "sklearn_pos":
+    elif mtype == "sklearn_pos":
+        # distinguish by checking if dict_vectorizer is present
         if "dict_vectorizer" in artifacts:
             return predict_pos_tfidf_plus_pos(text, artifacts)
-        return predict_pos_tfidf_only(text, artifacts)
-    raise ValueError(f"Unknown model type: {mtype}")
+        else:
+            return predict_pos_tfidf_only(text, artifacts)
+    else:
+        raise ValueError(f"Unknown model type: {mtype}")

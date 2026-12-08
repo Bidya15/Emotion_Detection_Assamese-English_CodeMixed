@@ -69,11 +69,11 @@
         "model": "saved_models/rnn_original.keras",
         "tokenizer": "saved_models/tokenizer_rnn_original.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 20000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "SimpleRNN trained on deduplicated original dataset"
+      "description": "SimpleRNN trained on original dataset"
     },
 
     "LSTM (Original)": {
@@ -84,11 +84,11 @@
         "model": "saved_models/lstm_original.keras",
         "tokenizer": "saved_models/tokenizer_lstm_original.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 2000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "LSTM trained on deduplicated original dataset"
+      "description": "LSTM trained on original dataset (shared tokenizer with BiLSTM, num_words=2000)"
     },
 
     "BiLSTM (Original)": {
@@ -99,11 +99,11 @@
         "model": "saved_models/bilstm_original.keras",
         "tokenizer": "saved_models/tokenizer_lstm_original.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 2000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "Bidirectional LSTM trained on deduplicated original dataset"
+      "description": "Bidirectional LSTM trained on original dataset — best overall model (88.4% accuracy)"
     },
 
     "Logistic Regression (Cleaned)": {
@@ -170,11 +170,11 @@
         "model": "saved_models/rnn_cleaned.keras",
         "tokenizer": "saved_models/tokenizer_rnn_cleaned.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 20000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "SimpleRNN trained on deduplicated cleaned dataset"
+      "description": "SimpleRNN trained on cleaned dataset"
     },
 
     "LSTM (Cleaned)": {
@@ -185,11 +185,11 @@
         "model": "saved_models/lstm_cleaned.keras",
         "tokenizer": "saved_models/tokenizer_lstm_cleaned.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 2000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "LSTM trained on deduplicated cleaned dataset"
+      "description": "LSTM trained on cleaned dataset"
     },
 
     "BiLSTM (Cleaned)": {
@@ -200,11 +200,11 @@
         "model": "saved_models/bilstm_cleaned.keras",
         "tokenizer": "saved_models/tokenizer_lstm_cleaned.json"
       },
-      "tokenizer_params": {"num_words": 15000, "oov_token": "<OOV>", "filters": ""},
+      "tokenizer_params": {"num_words": 2000, "oov_token": "<OOV>", "filters": ""},
       "sequence_params": {"max_length": 100, "padding": "post", "truncating": "post"},
       "has_proba": true,
       "pos_support": false,
-      "description": "Bidirectional LSTM trained on deduplicated cleaned dataset"
+      "description": "Bidirectional LSTM trained on cleaned dataset"
     },
 
     "POS Experiment — TF-IDF Only": {

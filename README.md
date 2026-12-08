@@ -53,8 +53,10 @@ Emotion_Detection-As-En/
 │   ├── requirements.txt
 │   ├── train_sklearn_and_pos.py
 │   ├── train_keras_models.py
-│   ├── utils/
-│   └── views/
+│   ├── results/
+│   ├── saved_models/
+│   ├── _legacy_pages/
+│   └── utils/
 └── comparison_dashboard.html                   # Static HTML summary report
 ```
 
@@ -90,11 +92,11 @@ streamlit run app.py
 
 Open `http://localhost:8501` in your browser. The dashboard provides six views:
 - **Home:** Dataset profiling, class distribution, sentence length stats, and original-vs-cleaned comparison.
-- **Try a Sentence:** Single-model prediction with full 9-class probability or SVM decision margin breakdown.
-- **Compare Models:** Side-by-side predictions and vote counts across all saved models.
-- **POS Features:** Controlled `Exp1.ipynb` ablation results plus live surface clue inspection and POS model inference.
-- **Model Benchmarks:** Controlled BiLSTM results, historical notebook summaries, per-class F1 scores, and confusion matrices.
-- **Error Analysis:** Searchable/filterable misclassified sentences, confusion pairs, and paired original-vs-cleaned outcomes.
+- **Predict an Emotion:** Single-model prediction with full 9-class probability or SVM decision score breakdown.
+- **Compare Model Predictions:** Side-by-side predictions and vote counts across all saved models.
+- **Explore Text Features:** Live lexical/script clue inspection and TF-IDF vs. TF-IDF + POS model comparison.
+- **Model Scores:** Historical notebook summaries, per-class BiLSTM F1 scores, and confusion matrices.
+- **Error Analysis:** Saved BiLSTM confusion matrix, misclassified sentences, and paired cleaning outcomes.
 
 ---
 
