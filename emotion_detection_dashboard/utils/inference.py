@@ -111,15 +111,29 @@ def predict_keras(
 
 # ── POS-feature experiment (TF-IDF only and TF-IDF + POS) ──────────────────
 
+def _ensure_nltk_pos_tagger() -> None:
+    """Download NLTK POS tagger data if missing (needed on fresh cloud containers)."""
+    import nltk  # noqa: PLC0415
+
+    for resource, package in [
+        ("taggers/averaged_perceptron_tagger_eng", "averaged_perceptron_tagger_eng"),
+        ("taggers/averaged_perceptron_tagger", "averaged_perceptron_tagger"),
+    ]:
+        try:
+            nltk.data.find(resource)
+        except LookupError:
+            nltk.download(package, quiet=True)
+
+
 def _extract_pos_features(text: str) -> Dict[str, float]:
     """
     Exact replica of Exp1.ipynb extract_pos_features().
     Uses TweetTokenizer + nltk.pos_tag + normalized POS counts.
     """
-    import nltk  # noqa: PLC0415
     from nltk.tokenize import TweetTokenizer  # noqa: PLC0415
     from nltk import pos_tag  # noqa: PLC0415
 
+    _ensure_nltk_pos_tagger()
     tokenizer = TweetTokenizer()
     tokens = tokenizer.tokenize(str(text))
     tagged = pos_tag(tokens)  # English averaged perceptron tagger
