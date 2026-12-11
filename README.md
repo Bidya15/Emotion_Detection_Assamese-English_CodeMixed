@@ -100,47 +100,20 @@ Open `http://localhost:8501` in your browser. The dashboard provides six views:
 
 ---
 
-## Known Limitations & Future Work
-
-- **Deduplicate before splitting:** All future training splits should deduplicate `(text, emotion)` pairs prior to `train_test_split` to eliminate train-test leakage.
-- **Class imbalance handling:** Applying `class_weight="balanced"` or focal loss consistently helps minority classes (`surprise`, `disgust`, `fear`) on the cleaned corpus.
-- **Language-specific POS / subword models:** Replacing the English NLTK POS tagger with an Assamese/Indic tagger or fine-tuning multilingual transformers (e.g., XLM-RoBERTa, MuRIL, IndicBERT) would better handle code-mixed morphology and Romanized variants.
-- **Standardized preprocessing:** Retaining negations, intensifiers, and Assamese punctuation rules only when paired validation confirms gains.
-
----
-
 ## Dataset Citation & Attribution
 
-The Assamese-English code-mixed emotion dataset used in this project is annotated with emotion labels based on Plutchik's wheel of emotions and was originally compiled by Afsana Laskar and Shikhar Kumar Sarma (2026), *Mendeley Data, V1*, DOI: `10.17632/b8cnwznwxv.1`.
+The Assamese-English code-mixed emotion dataset used in this project is annotated with emotion labels based on Plutchik's wheel of emotions and was compiled by Afsana Laskar and Shikhar Kumar Sarma (2026), *Mendeley Data, V1*, DOI: `10.17632/b8cnwznwxv.1`.
 
-### 1. In-Text Citations (Methodology / Dataset Section)
-
-- **IEEE Format (Numbered):**
-  > "To train and evaluate our model, we utilized the Assamese–English code-mixed dataset annotated with emotion labels based on Plutchik’s wheel of emotions, originally compiled by Laskar and Sarma [1]." *(Replace `[1]` with its actual reference order number in your paper.)*
-- **APA Format (Author-Date):**
-  > "To train and evaluate our model, we utilized the Assamese–English code-mixed dataset annotated with emotion labels based on Plutchik’s wheel of emotions (Laskar & Sarma, 2026)."
-
-### 2. Table / Figure Caption Attribution
-
-When presenting a table or chart summarizing dataset statistics (e.g., class distribution or sample counts), place the matching attribution immediately below the caption:
+### Reference Formats
 
 - **IEEE:**
-  `Table I. Emotion class distribution of the Assamese–English code-mixed dataset [1].`
-- **APA:**
-  `*Note.* Data adapted from Laskar and Sarma (2026).`
-
-### 3. Bibliography / References
-
-- **IEEE Style** (IEEE, Springer LNCS, and most NLP/CS venues):
   > [1] A. Laskar and S. K. Sarma, "Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model," Mendeley Data, V1, 2026, doi: 10.17632/b8cnwznwxv.1.
-- **APA Style (7th Edition):**
+- **APA (7th Edition):**
   > Laskar, A., & Sarma, S. K. (2026). Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/b8cnwznwxv.1
-- **ACM Style:**
+- **ACM:**
   > Afsana Laskar and Shikhar Kumar Sarma. 2026. Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model. Mendeley Data, V1. https://doi.org/10.17632/b8cnwznwxv.1
 
-### 4. LaTeX / BibTeX Entry
-
-Paste directly into `references.bib`:
+### BibTeX
 
 ```bibtex
 @misc{Laskar2026,
