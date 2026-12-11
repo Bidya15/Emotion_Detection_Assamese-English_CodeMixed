@@ -64,7 +64,7 @@ Emotion_Detection-As-En/
 
 ## Running the Streamlit Dashboard
 
-This source-only repository does not include datasets, generated CSV results, or trained model files. To use the dashboard with project data, place the required CSV datasets in `Data/` and run the training scripts below to generate local inference artifacts.
+Pre-trained inference artifacts (`emotion_detection_dashboard/saved_models/`) and evaluation/error CSVs (`Results/`, `Models/`, `Analysis/Error_Analysis/`) are included in this repository. The source datasets (`Data/*.csv`) are not redistributed here; to run notebooks or retrain models locally, download the dataset from [Mendeley Data (doi: 10.17632/b8cnwznwxv.1)](https://doi.org/10.17632/b8cnwznwxv.1) (see [Dataset Citation & Attribution](#dataset-citation--attribution) below) and place the CSV files in `Data/`.
 
 ### 1. Create an environment and install dependencies
 
@@ -75,9 +75,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### 2. (Optional) Generate saved model artifacts
+### 2. (Optional) Regenerate saved model artifacts
 
-Model artifacts are not tracked in this repository. Generate them locally from `Data/` with:
+To rebuild the local inference artifacts in `saved_models/` from `Data/`:
 
 ```powershell
 python train_sklearn_and_pos.py
@@ -106,4 +106,50 @@ Open `http://localhost:8501` in your browser. The dashboard provides six views:
 - **Class imbalance handling:** Applying `class_weight="balanced"` or focal loss consistently helps minority classes (`surprise`, `disgust`, `fear`) on the cleaned corpus.
 - **Language-specific POS / subword models:** Replacing the English NLTK POS tagger with an Assamese/Indic tagger or fine-tuning multilingual transformers (e.g., XLM-RoBERTa, MuRIL, IndicBERT) would better handle code-mixed morphology and Romanized variants.
 - **Standardized preprocessing:** Retaining negations, intensifiers, and Assamese punctuation rules only when paired validation confirms gains.
+
+---
+
+## Dataset Citation & Attribution
+
+The Assamese-English code-mixed emotion dataset used in this project is annotated with emotion labels based on Plutchik's wheel of emotions and was originally compiled by Afsana Laskar and Shikhar Kumar Sarma (2026), *Mendeley Data, V1*, DOI: `10.17632/b8cnwznwxv.1`.
+
+### 1. In-Text Citations (Methodology / Dataset Section)
+
+- **IEEE Format (Numbered):**
+  > "To train and evaluate our model, we utilized the Assamese–English code-mixed dataset annotated with emotion labels based on Plutchik’s wheel of emotions, originally compiled by Laskar and Sarma [1]." *(Replace `[1]` with its actual reference order number in your paper.)*
+- **APA Format (Author-Date):**
+  > "To train and evaluate our model, we utilized the Assamese–English code-mixed dataset annotated with emotion labels based on Plutchik’s wheel of emotions (Laskar & Sarma, 2026)."
+
+### 2. Table / Figure Caption Attribution
+
+When presenting a table or chart summarizing dataset statistics (e.g., class distribution or sample counts), place the matching attribution immediately below the caption:
+
+- **IEEE:**
+  `Table I. Emotion class distribution of the Assamese–English code-mixed dataset [1].`
+- **APA:**
+  `*Note.* Data adapted from Laskar and Sarma (2026).`
+
+### 3. Bibliography / References
+
+- **IEEE Style** (IEEE, Springer LNCS, and most NLP/CS venues):
+  > [1] A. Laskar and S. K. Sarma, "Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model," Mendeley Data, V1, 2026, doi: 10.17632/b8cnwznwxv.1.
+- **APA Style (7th Edition):**
+  > Laskar, A., & Sarma, S. K. (2026). Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/b8cnwznwxv.1
+- **ACM Style:**
+  > Afsana Laskar and Shikhar Kumar Sarma. 2026. Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik’s model. Mendeley Data, V1. https://doi.org/10.17632/b8cnwznwxv.1
+
+### 4. LaTeX / BibTeX Entry
+
+Paste directly into `references.bib`:
+
+```bibtex
+@misc{Laskar2026,
+  author       = {Laskar, Afsana and Sarma, Shikhar Kumar},
+  title        = {{Assamese-English Code Mixed dataset with Emotion Labelling using Plutchik's model}},
+  year         = {2026},
+  howpublished = {Mendeley Data, V1},
+  doi          = {10.17632/b8cnwznwxv.1},
+  url          = {https://doi.org/10.17632/b8cnwznwxv.1}
+}
+```
 

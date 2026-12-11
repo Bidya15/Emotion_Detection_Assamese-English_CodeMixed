@@ -12,6 +12,9 @@ __pycache__/
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
+# Source datasets (download from Mendeley Data: doi:10.17632/b8cnwznwxv.1)
+Data/*.csv
+
 # Local archives and duplicate scratch folders
 _archive_duplicates/
 Analysis.zip
